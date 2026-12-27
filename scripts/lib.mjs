@@ -611,7 +611,7 @@ export function renderProfileSection(summary) {
   return `<!-- open-source-qualification:start -->
 ## Open-source qualification
 
-Transparent, automatically refreshed evidence for my open-source work and the [Claude for Open Source program](${PROGRAM_URL}). See the [full dashboard and evidence](${dashboardLink}) and [methodology](${methodLink}).
+Transparent, automatically refreshed evidence for my open-source work and the [Claude for Open Source program](${PROGRAM_URL}). See the [full dashboard and evidence](${dashboardLink}) and [methodology](${methodLink}). This is evidence, not an Anthropic eligibility decision.
 
 ${badge('qualification.json', 'maintainer routes verified', dashboardLink)} ${badge('osi-projects.json', 'OSI-licensed projects', reportLink)} ${badge('external-merged-prs-12mo.json', 'external merged PRs in 12 months', reportLink)} ${badge('external-contributors.json', 'external contributors', reportLink)} ${badge('dependents.json', 'GitHub dependents', dashboardLink)}
 

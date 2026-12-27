@@ -4,7 +4,7 @@ Automated, evidence-based snapshot for **[saftman](https://github.com/saftman)**
 
 [![Refresh qualification data](https://github.com/saftman/open-source-qualification/actions/workflows/update.yml/badge.svg)](https://github.com/saftman/open-source-qualification/actions/workflows/update.yml)
 
-> **Generated:** 2026-12-27T15:57:45.143Z · [Detailed report](report.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
+> **Generated:** 2026-12-27T15:59:18.203Z · [Detailed report](report.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
 
 [![maintainer routes verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fqualification.json)](#claude-for-open-source-checks) [![OSI-licensed projects](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fosi-projects.json)](#maintained-projects) [![GitHub account age](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Faccount-age.json)](#general-requirements) [![external merged PRs in 12 months](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fexternal-merged-prs-12mo.json)](#claude-for-open-source-checks) [![external contributors](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fexternal-contributors.json)](#maintained-projects) [![GitHub dependents](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fdependents.json)](#additional-metrics) [![verified monthly downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fdownloads.json)](#package-registry-checks)
 
@@ -67,7 +67,7 @@ Source repositories (non-forks). Forks are listed in the [full report](report.md
 | [DiscordBot](https://github.com/saftman/DiscordBot) | 0 | 0 | 0 | 0 | 0 | — | 0% | — | — |
 
 - Releases across maintained projects: **4** (59 release-asset downloads, context only)
-- Recent default-branch commits (90 days): **142**
+- Recent default-branch commits (90 days): **143**
 - Largest external-contributor base in one repo (12 months): **10** in [streamkit](https://github.com/saftman/streamkit)
 - External contributors in source repositories: **11**; unique contributors: **12**
 

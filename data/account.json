@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:57:45.143Z",
-  "sources_checked_at": "2026-12-27T15:57:45.143Z",
+  "generated_at": "2026-12-27T15:59:18.203Z",
+  "sources_checked_at": "2026-12-27T15:59:18.203Z",
   "source_urls": {
     "program": "https://claude.com/contact-sales/claude-for-oss",
     "terms": "https://www.anthropic.com/claude-for-oss-terms",
@@ -22,27 +22,27 @@
     {
       "title": "Claude for Open Source program page",
       "url": "https://claude.com/contact-sales/claude-for-oss",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "title": "Claude for Open Source Terms and Conditions",
       "url": "https://www.anthropic.com/claude-for-oss-terms",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "title": "OpenSSF Criticality Score official data archive",
       "url": "https://github.com/ossf/criticality_score/tree/main/data",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "title": "OpenSSF Scorecard API",
       "url": "https://api.securityscorecards.dev/",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "title": "deps.dev API",
       "url": "https://api.deps.dev/",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     }
   ],
   "account": {
@@ -55,7 +55,7 @@
   },
   "summary": {
     "schema_version": 1,
-    "generated_at": "2026-12-27T15:57:45.143Z",
+    "generated_at": "2026-12-27T15:59:18.203Z",
     "account": {
       "login": "saftman",
       "created_at": "2021-03-04T11:30:29Z",
@@ -68,7 +68,7 @@
       "program_url": "https://claude.com/contact-sales/claude-for-oss",
       "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
       "application_url": "https://claude.com/open-source-max",
-      "rules_checked_at": "2026-12-27T15:57:45.143Z"
+      "rules_checked_at": "2026-12-27T15:59:18.203Z"
     },
     "totals": {
       "public_repositories": 54,
@@ -94,7 +94,7 @@
       "package_check_failed_count": 0,
       "releases_total": 4,
       "release_asset_downloads_total": 59,
-      "commits_90d_total": 142,
+      "commits_90d_total": 143,
       "public_events_90d": 300,
       "qualifying_public_events_90d": 89,
       "account_created_at": "2021-03-04T11:30:29Z",
@@ -280,7 +280,7 @@
         "open_issues": 0,
         "created_at": "2026-12-27T15:32:54Z",
         "updated_at": "2026-12-27T15:53:26Z",
-        "pushed_at": "2026-12-27T15:57:28Z",
+        "pushed_at": "2026-12-27T15:58:20Z",
         "default_branch": "main",
         "has_issues": true,
         "has_discussions": false,
@@ -1975,7 +1975,7 @@
         "open_issues": 0,
         "created_at": "2026-12-27T15:32:54Z",
         "updated_at": "2026-12-27T15:53:26Z",
-        "pushed_at": "2026-12-27T15:57:28Z",
+        "pushed_at": "2026-12-27T15:58:20Z",
         "default_branch": "main",
         "has_issues": true,
         "has_discussions": false,
@@ -2031,9 +2031,9 @@
           "releases": []
         },
         "commits_90d": {
-          "count": 3,
+          "count": 4,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/open-source-qualification/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/open-source-qualification/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 42,
@@ -2084,7 +2084,7 @@
             "total_downloads": null,
             "note": "Manifest declares the package private or publish=false; no public registry download metric.",
             "registry_url": null,
-            "checked_at": "2026-12-27T15:57:45.143Z"
+            "checked_at": "2026-12-27T15:59:18.203Z"
           }
         ],
         "tree_paths_count": 22,
@@ -2638,7 +2638,7 @@
         "commits_90d": {
           "count": 117,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/streamkit/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/streamkit/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 100,
@@ -2692,7 +2692,7 @@
             "total_downloads": null,
             "note": "A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads.",
             "registry_url": "https://pypi.org/project/streamkit/",
-            "checked_at": "2026-12-27T15:57:45.143Z",
+            "checked_at": "2026-12-27T15:59:18.203Z",
             "ownership_check": {
               "expected_url_fragment": "github.com/saftman/streamkit",
               "linked_urls_checked": 2
@@ -2778,7 +2778,7 @@
         "commits_90d": {
           "count": 7,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/saftman/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/saftman/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 28,
@@ -2913,7 +2913,7 @@
         "commits_90d": {
           "count": 9,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/realfit/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/realfit/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 100,
@@ -2969,7 +2969,7 @@
             "total_downloads": null,
             "note": "Android application; no public package-registry download metric.",
             "registry_url": null,
-            "checked_at": "2026-12-27T15:57:45.143Z"
+            "checked_at": "2026-12-27T15:59:18.203Z"
           }
         ],
         "tree_paths_count": 55,
@@ -3051,7 +3051,7 @@
         "commits_90d": {
           "count": 4,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/irl-toolkit/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/irl-toolkit/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 42,
@@ -3101,7 +3101,7 @@
             "total_downloads": null,
             "note": "No PyPI project with this name was found; not published on PyPI.",
             "registry_url": "https://pypi.org/project/irl-toolkit/",
-            "checked_at": "2026-12-27T15:57:45.143Z"
+            "checked_at": "2026-12-27T15:59:18.203Z"
           }
         ],
         "tree_paths_count": 12,
@@ -3217,7 +3217,7 @@
         "commits_90d": {
           "count": 2,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/mcrender/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/mcrender/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 57,
@@ -3277,7 +3277,7 @@
             "total_downloads": null,
             "note": "Manifest declares the package private or publish=false; no public registry download metric.",
             "registry_url": null,
-            "checked_at": "2026-12-27T15:57:45.143Z"
+            "checked_at": "2026-12-27T15:59:18.203Z"
           },
           {
             "repo": "mcrender",
@@ -3289,7 +3289,7 @@
             "total_downloads": null,
             "note": "Manifest declares the package private or publish=false; no public registry download metric.",
             "registry_url": null,
-            "checked_at": "2026-12-27T15:57:45.143Z"
+            "checked_at": "2026-12-27T15:59:18.203Z"
           }
         ],
         "tree_paths_count": 113,
@@ -3371,7 +3371,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/sc5_360/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/sc5_360/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 0,
@@ -3478,7 +3478,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/transcriber-fakeyou/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/transcriber-fakeyou/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 28,
@@ -3588,7 +3588,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/projecta/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/projecta/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 28,
@@ -3638,7 +3638,7 @@
             "total_downloads": null,
             "note": "No PyPI project with this name was found; not published on PyPI.",
             "registry_url": "https://pypi.org/project/rvc-beta/",
-            "checked_at": "2026-12-27T15:57:45.143Z"
+            "checked_at": "2026-12-27T15:59:18.203Z"
           }
         ],
         "tree_paths_count": 147,
@@ -3720,7 +3720,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/mc-server-logger-dc/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/mc-server-logger-dc/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 28,
@@ -3829,7 +3829,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/realtm/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/realtm/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 14,
@@ -3938,7 +3938,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/streams/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/streams/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 14,
@@ -4039,7 +4039,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/ytstreams/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/ytstreams/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 0,
@@ -4138,7 +4138,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/fake-discord-nitro/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/fake-discord-nitro/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 28,
@@ -4239,7 +4239,7 @@
         "commits_90d": {
           "count": 0,
           "capped": false,
-          "source_url": "https://api.github.com/repos/saftman/DiscordBot/commits?since=2026-09-28T15%3A57%3A45.143Z&per_page=1"
+          "source_url": "https://api.github.com/repos/saftman/DiscordBot/commits?since=2026-09-28T15%3A59%3A18.203Z&per_page=1"
         },
         "community": {
           "health_percentage": 0,
@@ -4288,7 +4288,7 @@
       "total_downloads": null,
       "note": "Manifest declares the package private or publish=false; no public registry download metric.",
       "registry_url": null,
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "repo": "streamkit",
@@ -4300,7 +4300,7 @@
       "total_downloads": null,
       "note": "A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads.",
       "registry_url": "https://pypi.org/project/streamkit/",
-      "checked_at": "2026-12-27T15:57:45.143Z",
+      "checked_at": "2026-12-27T15:59:18.203Z",
       "ownership_check": {
         "expected_url_fragment": "github.com/saftman/streamkit",
         "linked_urls_checked": 2
@@ -4316,7 +4316,7 @@
       "total_downloads": null,
       "note": "Android application; no public package-registry download metric.",
       "registry_url": null,
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "repo": "irl-toolkit",
@@ -4328,7 +4328,7 @@
       "total_downloads": null,
       "note": "No PyPI project with this name was found; not published on PyPI.",
       "registry_url": "https://pypi.org/project/irl-toolkit/",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "repo": "mcrender",
@@ -4340,7 +4340,7 @@
       "total_downloads": null,
       "note": "Manifest declares the package private or publish=false; no public registry download metric.",
       "registry_url": null,
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "repo": "mcrender",
@@ -4352,7 +4352,7 @@
       "total_downloads": null,
       "note": "Manifest declares the package private or publish=false; no public registry download metric.",
       "registry_url": null,
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     },
     {
       "repo": "projecta",
@@ -4364,7 +4364,7 @@
       "total_downloads": null,
       "note": "No PyPI project with this name was found; not published on PyPI.",
       "registry_url": "https://pypi.org/project/rvc-beta/",
-      "checked_at": "2026-12-27T15:57:45.143Z"
+      "checked_at": "2026-12-27T15:59:18.203Z"
     }
   ],
   "external_contributions": {
@@ -4576,7 +4576,7 @@
       "status": "not_listed",
       "snapshot": "20250725_all.json.gz",
       "urls_snapshot": "20260510_github_urls.csv.gz",
-      "checked_at": "2026-12-27T15:57:45.143Z",
+      "checked_at": "2026-12-27T15:59:18.203Z",
       "dataset_commit": "0e76c6a99d865dddcbd89dff4117f0a54b1abfb8",
       "dataset_commit_date": "2026-08-27T01:38:23Z",
       "matches": [],
