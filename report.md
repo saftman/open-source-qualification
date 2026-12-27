@@ -1,6 +1,6 @@
 # Detailed open-source qualification report
 
-**Generated:** 2026-12-27T15:56:20.124Z · **Account:** [saftman](https://github.com/saftman) · [Dashboard](README.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
+**Generated:** 2026-12-27T15:57:45.143Z · **Account:** [saftman](https://github.com/saftman) · [Dashboard](README.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
 
 Official rules: [Claude for Open Source program page](https://claude.com/contact-sales/claude-for-oss) · [Terms and Conditions](https://www.anthropic.com/claude-for-oss-terms) (checked 2026-12-27). This report is evidence, not an Anthropic decision.
 
@@ -54,9 +54,9 @@ All public non-fork repositories. Forks are excluded from qualification metrics.
 
 | Repository | Type | Stars | Forks | Language | License | Last push | Releases | Commits 90d | Unique contrib. | External contrib. | Ext. merged PRs all / 12mo | Dependents repos / pkg | Health | Bus factor | Scorecard | deps.dev | Criticality |
 | --- | --- | ---: | ---: | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
+| [open-source-qualification](https://github.com/saftman/open-source-qualification) | source | 0 | 0 | JavaScript | MIT (OSI) | 2026-12-27 | 0 | 3 | 1 | 0 | 0 / 0 | 0 / 0 | 42% | 1 | no_published_result | not_indexed | not_listed |
 | [streamkit](https://github.com/saftman/streamkit) | source | 3 | 12 | Python | MIT (OSI) | 2026-12-27 | 3 | 117 | 11 | 10 | 24 / 24 | 17 / 1 | 100% | 1 | no_published_result | not_indexed | not_listed |
 | [saftman](https://github.com/saftman/saftman) | source | 0 | 0 | JavaScript | — | 2026-12-27 | 0 | 7 | 1 | 0 | 0 / 0 | 0 / 0 | 28% | 1 | no_published_result | not_indexed | not_listed |
-| [open-source-qualification](https://github.com/saftman/open-source-qualification) | source | 0 | 0 | JavaScript | MIT (OSI) | 2026-12-27 | 0 | 2 | 1 | 0 | 0 / 0 | 0 / 0 | 42% | 1 | no_published_result | not_indexed | not_listed |
 | [realfit](https://github.com/saftman/realfit) | source | 1 | 1 | Kotlin | GPL-3.0 (OSI) | 2026-12-27 | 0 | 9 | 2 | 1 | 1 / 1 | 0 / 0 | 100% | 1 | no_published_result | not_indexed | not_listed |
 | [irl-toolkit](https://github.com/saftman/irl-toolkit) | source | 0 | 0 | Python | MIT (OSI) | 2026-12-25 | 0 | 4 | 1 | 0 | 0 / 0 | 0 / 0 | 42% | 1 | no_published_result | not_indexed | not_listed |
 | [mcrender](https://github.com/saftman/mcrender) | source | 1 | 0 | TypeScript | GPL-3.0-or-later (OSI) | 2026-12-13 | 1 | 2 | 1 | 0 | 0 / 0 | 0 / 0 | 57% | 1 | no_published_result | not_indexed | not_listed |
@@ -71,6 +71,24 @@ All public non-fork repositories. Forks are excluded from qualification metrics.
 | [DiscordBot](https://github.com/saftman/DiscordBot) | source | 0 | 0 | — | — | 2021-04-14 | 0 | 0 | 0 | 0 | 0 / 0 | — / — | 0% | — | no_published_result | not_indexed | not_listed |
 
 ### Per-repository evidence
+
+### [open-source-qualification](https://github.com/saftman/open-source-qualification)
+
+- **Type / state:** source repository · active · default branch `main`
+- **Created / last push:** 2026-12-27 / 2026-12-27
+- **Stars / forks / open issues+PRs:** 0 / 0 / 0
+- **License:** MIT (OSI-approved) · evidence: github_license_api · [repository license metadata](https://github.com/saftman/open-source-qualification)
+- **Contributors:** 1 identified non-bot · 0 external · 0 anonymous commit entries · bus factor at 50%: 1
+- **Merged PRs:** 0 total · 0 external all-time · 0 external in last 12 months (0 unique external authors)
+- **Dependents (GitHub page):** 0 repositories / 0 packages · [source](https://github.com/saftman/open-source-qualification/network/dependents)
+- **Community profile:** health 42% · files: license, readme
+- **Recent default-branch commits (90 days):** 3
+- **OpenSSF Scorecard:** no_published_result · [API](https://api.securityscorecards.dev/projects/github.com/saftman/open-source-qualification)
+- **deps.dev:** not_indexed · [API](https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fopen-source-qualification)
+- **OpenSSF Criticality:** not_listed · [dataset](https://github.com/ossf/criticality_score/tree/main/data)
+
+**Package candidates**
+- npm `saftman-open-source-qualification`: not_published_private — Manifest declares the package private or publish=false; no public registry download metric.
 
 ### [streamkit](https://github.com/saftman/streamkit)
 
@@ -123,24 +141,6 @@ All public non-fork repositories. Forks are excluded from qualification metrics.
 - **OpenSSF Scorecard:** no_published_result · [API](https://api.securityscorecards.dev/projects/github.com/saftman/saftman)
 - **deps.dev:** not_indexed · [API](https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fsaftman)
 - **OpenSSF Criticality:** not_listed · [dataset](https://github.com/ossf/criticality_score/tree/main/data)
-
-### [open-source-qualification](https://github.com/saftman/open-source-qualification)
-
-- **Type / state:** source repository · active · default branch `main`
-- **Created / last push:** 2026-12-27 / 2026-12-27
-- **Stars / forks / open issues+PRs:** 0 / 0 / 0
-- **License:** MIT (OSI-approved) · evidence: github_license_api · [repository license metadata](https://github.com/saftman/open-source-qualification)
-- **Contributors:** 1 identified non-bot · 0 external · 0 anonymous commit entries · bus factor at 50%: 1
-- **Merged PRs:** 0 total · 0 external all-time · 0 external in last 12 months (0 unique external authors)
-- **Dependents (GitHub page):** 0 repositories / 0 packages · [source](https://github.com/saftman/open-source-qualification/network/dependents)
-- **Community profile:** health 42% · files: license, readme
-- **Recent default-branch commits (90 days):** 2
-- **OpenSSF Scorecard:** no_published_result · [API](https://api.securityscorecards.dev/projects/github.com/saftman/open-source-qualification)
-- **deps.dev:** not_indexed · [API](https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fopen-source-qualification)
-- **OpenSSF Criticality:** not_listed · [dataset](https://github.com/ossf/criticality_score/tree/main/data)
-
-**Package candidates**
-- npm `saftman-open-source-qualification`: not_published_private — Manifest declares the package private or publish=false; no public registry download metric.
 
 ### [realfit](https://github.com/saftman/realfit)
 
@@ -346,9 +346,9 @@ All public non-fork repositories. Forks are excluded from qualification metrics.
 
 | Repository | Type | State | Stars | Forks | Language | License | Last push |
 | --- | --- | --- | ---: | ---: | --- | --- | --- |
+| [open-source-qualification](https://github.com/saftman/open-source-qualification) | source | active | 0 | 0 | JavaScript | MIT | 2026-12-27 |
 | [streamkit](https://github.com/saftman/streamkit) | source | active | 3 | 12 | Python | MIT | 2026-12-27 |
 | [saftman](https://github.com/saftman/saftman) | source | active | 0 | 0 | JavaScript | — | 2026-12-27 |
-| [open-source-qualification](https://github.com/saftman/open-source-qualification) | source | active | 0 | 0 | JavaScript | MIT | 2026-12-27 |
 | [belaUI](https://github.com/saftman/belaUI) | fork | active | 0 | 0 | — | GPL-3.0 | 2026-12-27 |
 | [OSSDrop](https://github.com/saftman/OSSDrop) | fork | active | 0 | 0 | — | NOASSERTION | 2026-12-27 |
 | [youpdated](https://github.com/saftman/youpdated) | fork | active | 0 | 0 | — | MIT | 2026-12-27 |
@@ -427,8 +427,8 @@ All public non-fork repositories. Forks are excluded from qualification metrics.
 
 | Repository | Registry | Package | Declaration | Status | Monthly downloads | Total downloads | Note |
 | --- | --- | --- | --- | --- | ---: | ---: | --- |
-| streamkit | PyPI | `streamkit` | public candidate | name_collision | — | — | A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads. |
 | open-source-qualification | npm | `saftman-open-source-qualification` | private | not_published_private | — | — | Manifest declares the package private or publish=false; no public registry download metric. |
+| streamkit | PyPI | `streamkit` | public candidate | name_collision | — | — | A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads. |
 | realfit | Google Play / APK | `—` | public candidate | not_a_registry_package | — | — | Android application; no public package-registry download metric. |
 | irl-toolkit | PyPI | `irl-toolkit` | public candidate | not_published | — | — | No PyPI project with this name was found; not published on PyPI. |
 | mcrender | crates.io | `realtm-launcher` | private | not_published_private | — | — | Manifest declares the package private or publish=false; no public registry download metric. |
@@ -439,7 +439,7 @@ Verified monthly downloads total: **0**. Package checks failed: **0**. Same-name
 
 ## 7. Additional open-source metrics
 
-- **OpenSSF Criticality Score:** status **not_listed**; snapshot **20250725_all.json.gz**; checked **2026-12-27T15:56:20.124Z**; dataset commit **0e76c6a99d865dddcbd89dff4117f0a54b1abfb8**. No maintained saftman repository appears in this official OpenSSF Criticality dataset snapshot. Absence is recorded as not listed, not as a score of 0. Source: [official data directory](https://github.com/ossf/criticality_score/tree/main/data).
+- **OpenSSF Criticality Score:** status **not_listed**; snapshot **20250725_all.json.gz**; checked **2026-12-27T15:57:45.143Z**; dataset commit **0e76c6a99d865dddcbd89dff4117f0a54b1abfb8**. No maintained saftman repository appears in this official OpenSSF Criticality dataset snapshot. Absence is recorded as not listed, not as a score of 0. Source: [official data directory](https://github.com/ossf/criticality_score/tree/main/data).
 - **OpenSSF Scorecard:** No published official Scorecard result was found for any of the 15 maintained repositories; each official API lookup returned HTTP 404 at collection time. No score is shown when the official API returns 404.
 - **deps.dev:** None of the 15 maintained repositories was indexed on deps.dev; each official API lookup returned HTTP 404 at collection time.
 - **Libraries.io:** unavailable — LIBRARIES_IO_API_KEY is not configured; no Libraries.io data was collected or estimated..
