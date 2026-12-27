@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:51:51.445Z",
+  "generated_at": "2026-12-27T15:53:37.712Z",
   "account": {
     "login": "saftman",
     "created_at": "2021-03-04T11:30:29Z",
@@ -13,7 +13,7 @@
     "program_url": "https://claude.com/contact-sales/claude-for-oss",
     "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
     "application_url": "https://claude.com/open-source-max",
-    "rules_checked_at": "2026-12-27T15:51:51.445Z"
+    "rules_checked_at": "2026-12-27T15:53:37.712Z"
   },
   "totals": {
     "public_repositories": 54,
@@ -22,7 +22,7 @@
     "archived_public_repositories": 0,
     "stars_total": 6,
     "forks_total": 15,
-    "osi_source_repositories": 6,
+    "osi_source_repositories": 7,
     "unique_contributors": 12,
     "external_contributors": 11,
     "external_merged_prs_total": 25,
@@ -39,7 +39,7 @@
     "package_check_failed_count": 0,
     "releases_total": 4,
     "release_asset_downloads_total": 59,
-    "commits_90d_total": 137,
+    "commits_90d_total": 138,
     "public_events_90d": 300,
     "qualifying_public_events_90d": 89,
     "account_created_at": "2021-03-04T11:30:29Z",
@@ -176,7 +176,7 @@
       {
         "id": "osi_project",
         "title": "Maintain or contribute to a project with an OSI-approved license",
-        "observed": "6 maintained source repositories with a verified OSI-approved license",
+        "observed": "7 maintained source repositories with a verified OSI-approved license",
         "status": "met",
         "sources": [
           "licenses"

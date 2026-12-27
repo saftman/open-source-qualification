@@ -4,7 +4,7 @@ Automated, evidence-based snapshot for **[saftman](https://github.com/saftman)**
 
 [![Refresh qualification data](https://github.com/saftman/open-source-qualification/actions/workflows/update.yml/badge.svg)](https://github.com/saftman/open-source-qualification/actions/workflows/update.yml)
 
-> **Generated:** 2026-12-27T15:51:51.445Z · [Detailed report](report.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
+> **Generated:** 2026-12-27T15:53:37.712Z · [Detailed report](report.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
 
 [![maintainer routes verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fqualification.json)](#claude-for-open-source-checks) [![OSI-licensed projects](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fosi-projects.json)](#maintained-projects) [![GitHub account age](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Faccount-age.json)](#general-requirements) [![external merged PRs in 12 months](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fexternal-merged-prs-12mo.json)](#claude-for-open-source-checks) [![external contributors](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fexternal-contributors.json)](#maintained-projects) [![GitHub dependents](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fdependents.json)](#additional-metrics) [![verified monthly downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fdownloads.json)](#package-registry-checks)
 
@@ -39,7 +39,7 @@ Official rules checked: **2026-12-27** · [Program page](https://claude.com/cont
 | Natural person, age of majority, legal residence, not subject to restrictions | Cannot be verified from public APIs; manual attestation required | ❓ Not verified | [source](https://www.anthropic.com/claude-for-oss-terms) |
 | GitHub account in good standing and at least two years old | Account created 2021-03-04T11:30:29Z (5.82 years); good standing requires manual verification | ✅ Age met; good standing manual | [source](https://api.github.com/users/saftman) |
 | Public open-source activity in the last 90 days | 89 qualifying public event(s) in the last 90 days | ✅ Met | [source](https://api.github.com/users/saftman/events/public) |
-| Maintain or contribute to a project with an OSI-approved license | 6 maintained source repositories with a verified OSI-approved license | ✅ Met | [source](https://github.com/saftman/open-source-qualification/blob/main/report.md#3-maintained-source-repositories) |
+| Maintain or contribute to a project with an OSI-approved license | 7 maintained source repositories with a verified OSI-approved license | ✅ Met | [source](https://github.com/saftman/open-source-qualification/blob/main/report.md#3-maintained-source-repositories) |
 | Not an Anthropic employee, contractor, agent or immediate household member | Cannot be verified from public APIs; manual attestation required | ❓ Not verified | [source](https://www.anthropic.com/claude-for-oss-terms) |
 
 **How to read this:** “Met” means the public data satisfies a threshold. “Not verified” means public data cannot establish it (or the official dataset has no entry). “Manual / discretionary” needs a person to provide evidence. Exact sources and formulas are in [methodology.md](methodology.md) and [report.md](report.md).
@@ -50,8 +50,8 @@ Source repositories (non-forks). Forks are listed in the [full report](report.md
 
 | Repository | Stars | Unique contributors | External contributors | External merged PRs (12 mo) | Releases | License | Community health | Scorecard | Criticality |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| [open-source-qualification](https://github.com/saftman/open-source-qualification) | 0 | 1 | 0 | 0 | 0 | MIT (OSI) | 42% | — | — |
 | [streamkit](https://github.com/saftman/streamkit) | 3 | 11 | 10 | 24 | 3 | MIT (OSI) | 100% | — | — |
-| [open-source-qualification](https://github.com/saftman/open-source-qualification) | 0 | 0 | 0 | 0 | 0 | — | 14% | — | — |
 | [realfit](https://github.com/saftman/realfit) | 1 | 2 | 1 | 1 | 0 | GPL-3.0 (OSI) | 100% | — | — |
 | [saftman](https://github.com/saftman/saftman) | 0 | 1 | 0 | 0 | 0 | — | 28% | — | — |
 | [irl-toolkit](https://github.com/saftman/irl-toolkit) | 0 | 1 | 0 | 0 | 0 | MIT (OSI) | 42% | — | — |
@@ -67,7 +67,7 @@ Source repositories (non-forks). Forks are listed in the [full report](report.md
 | [DiscordBot](https://github.com/saftman/DiscordBot) | 0 | 0 | 0 | 0 | 0 | — | 0% | — | — |
 
 - Releases across maintained projects: **4** (59 release-asset downloads, context only)
-- Recent default-branch commits (90 days): **137**
+- Recent default-branch commits (90 days): **138**
 - Largest external-contributor base in one repo (12 months): **10** in [streamkit](https://github.com/saftman/streamkit)
 - External contributors in source repositories: **11**; unique contributors: **12**
 
@@ -77,6 +77,7 @@ Candidate packages come from repository manifests. A package is counted only if 
 
 | Repository | Registry | Package | Status | Monthly downloads | Note |
 | --- | --- | --- | --- | ---: | --- |
+| open-source-qualification | npm | `saftman-open-source-qualification` | not_published_private | — | Manifest declares the package private or publish=false; no public registry download metric. |
 | streamkit | PyPI | `streamkit` | name_collision | — | A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads. |
 | realfit | Google Play / APK | `—` | not_a_registry_package | — | Android application; no public package-registry download metric. |
 | irl-toolkit | PyPI | `irl-toolkit` | not_published | — | No PyPI project with this name was found; not published on PyPI. |
