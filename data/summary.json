@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:53:37.712Z",
+  "generated_at": "2026-12-27T15:56:20.124Z",
   "account": {
     "login": "saftman",
     "created_at": "2021-03-04T11:30:29Z",
@@ -13,7 +13,7 @@
     "program_url": "https://claude.com/contact-sales/claude-for-oss",
     "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
     "application_url": "https://claude.com/open-source-max",
-    "rules_checked_at": "2026-12-27T15:53:37.712Z"
+    "rules_checked_at": "2026-12-27T15:56:20.124Z"
   },
   "totals": {
     "public_repositories": 54,
@@ -33,13 +33,13 @@
     "max_external_contributors_repo": "streamkit",
     "dependent_repositories": 17,
     "dependent_packages": 1,
-    "dependent_unavailable_repositories": 3,
+    "dependent_unavailable_repositories": 2,
     "owned_published_packages": 0,
     "monthly_downloads_verified": 0,
     "package_check_failed_count": 0,
     "releases_total": 4,
     "release_asset_downloads_total": 59,
-    "commits_90d_total": 138,
+    "commits_90d_total": 141,
     "public_events_90d": 300,
     "qualifying_public_events_90d": 89,
     "account_created_at": "2021-03-04T11:30:29Z",
@@ -202,7 +202,7 @@
   },
   "data_quality": {
     "errors_count": 0,
-    "dependent_unavailable_repositories": 3,
+    "dependent_unavailable_repositories": 2,
     "package_check_failed_count": 0,
     "criticality_status": "not_listed",
     "scorecard_available_repositories": 0,

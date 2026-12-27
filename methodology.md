@@ -35,7 +35,7 @@ All data is public or accessible with the workflow’s GitHub token. The updater
 
 ### Repository inventory and scope
 
-- Scope: all public repositories owned by `saftman`, fetched from `GET /user/repos?affiliation=owner&visibility=public` with pagination.
+- Scope: all public repositories owned by `saftman`, fetched from `GET /users/saftman/repos?type=owner` with pagination (public data; works with the GitHub Actions installation token and public access).
 - **Source repositories**: public repositories that are not forks. They are used for contributor, pull request, release, license, dependents and package checks.
 - **Fork repositories**: included in the inventory for transparency, but excluded from qualification totals. Upstream contributors and upstream history are not treated as contributions to `saftman`-maintained projects.
 - Empty, archived or unavailable repository endpoints are recorded as unavailable rather than silently counted as zero where the API does not return a value.

@@ -838,7 +838,7 @@ async function main() {
   const accountAgeDays = Math.floor((NOW.getTime() - accountCreated.getTime()) / (24 * 60 * 60 * 1000));
   const accountAgeYears = Number((accountAgeDays / 365.25).toFixed(2));
 
-  const rawRepos = await ghPaged('/user/repos?affiliation=owner&visibility=public&sort=pushed&per_page=100');
+  const rawRepos = await ghPaged(`/users/${OWNER}/repos?type=owner&per_page=100&sort=pushed`);
   const publicRepos = rawRepos
     .filter((repo) => !repo.private)
     .map(normalizeRepo)
