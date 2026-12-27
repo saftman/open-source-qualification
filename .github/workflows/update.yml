@@ -1,0 +1,52 @@
+name: Refresh qualification data
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-open-source-qualification
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run unit tests
+        run: node --test
+
+      - name: Refresh dashboard data and reports
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LIBRARIES_IO_API_KEY: ${{ secrets.LIBRARIES_IO_API_KEY }}
+        run: node scripts/update.mjs
+
+      - name: Commit updated dashboard files
+        run: |
+          if git diff --quiet; then
+            echo "No dashboard changes to commit."
+            exit 0
+          fi
+          test -s data/summary.json
+          test -s README.md
+          test -s report.md
+          test -s methodology.md
+          test -s data/profile-section.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md report.md methodology.md data
+          git commit -m "chore: refresh open-source qualification data"
+          git pull --rebase origin main
+          git push

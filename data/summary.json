@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T15:51:51.445Z",
+  "account": {
+    "login": "saftman",
+    "created_at": "2021-03-04T11:30:29Z",
+    "account_age_days": 2124,
+    "account_age_years": 5.82,
+    "public_repositories": 54
+  },
+  "program": {
+    "name": "Claude for Open Source",
+    "program_url": "https://claude.com/contact-sales/claude-for-oss",
+    "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
+    "application_url": "https://claude.com/open-source-max",
+    "rules_checked_at": "2026-12-27T15:51:51.445Z"
+  },
+  "totals": {
+    "public_repositories": 54,
+    "source_repositories": 15,
+    "fork_repositories": 39,
+    "archived_public_repositories": 0,
+    "stars_total": 6,
+    "forks_total": 15,
+    "osi_source_repositories": 6,
+    "unique_contributors": 12,
+    "external_contributors": 11,
+    "external_merged_prs_total": 25,
+    "external_merged_prs_12mo": 25,
+    "external_merged_prs_authored_total": 13,
+    "external_merged_prs_authored_12mo": 13,
+    "max_external_contributors_12mo": 10,
+    "max_external_contributors_repo": "streamkit",
+    "dependent_repositories": 17,
+    "dependent_packages": 1,
+    "dependent_unavailable_repositories": 3,
+    "owned_published_packages": 0,
+    "monthly_downloads_verified": 0,
+    "package_check_failed_count": 0,
+    "releases_total": 4,
+    "release_asset_downloads_total": 59,
+    "commits_90d_total": 137,
+    "public_events_90d": 300,
+    "qualifying_public_events_90d": 89,
+    "account_created_at": "2021-03-04T11:30:29Z",
+    "account_age_days": 2124,
+    "account_age_years": 5.82,
+    "account_older_than_two_years": true
+  },
+  "qualification": {
+    "routes": [
+      {
+        "id": "dependents",
+        "title": "Maintainer: dependent projects or packages",
+        "threshold": "500 dependent repositories OR 100 dependent packages",
+        "observed": "17 dependent repositories; 1 dependent package",
+        "observed_value": {
+          "dependent_repositories": 17,
+          "dependent_packages": 1
+        },
+        "status": "not_met",
+        "sources": [
+          "dependents"
+        ]
+      },
+      {
+        "id": "downloads",
+        "title": "Maintainer: package downloads",
+        "threshold": "200,000 or more combined monthly downloads across public package registries",
+        "observed": "0 verified monthly downloads from owned published packages",
+        "observed_value": {
+          "monthly_downloads_verified": 0
+        },
+        "status": "not_met",
+        "sources": [
+          "packages",
+          "registries"
+        ]
+      },
+      {
+        "id": "foundation",
+        "title": "Maintainer: recognized foundation or language project",
+        "threshold": "Listed committer or maintainer on a recognized foundation or language project",
+        "observed": "No public-API verification; requires manual evidence",
+        "observed_value": null,
+        "status": "unverified",
+        "sources": [
+          "terms"
+        ],
+        "note": "Examples in the official terms include CPython, Rust team, Node.js TSC, Apache PMC, CNCF, Kubernetes, Linux kernel, Django and Rails."
+      },
+      {
+        "id": "external_prs",
+        "title": "Maintainer: merged pull requests in external repositories",
+        "threshold": "100 or more authored pull requests merged into public repositories you do not own in the last 12 months",
+        "observed": "13 merged external pull requests in the last 12 months",
+        "observed_value": {
+          "merged_external_pull_requests_12mo": 13
+        },
+        "status": "not_met",
+        "sources": [
+          "external_prs_search"
+        ]
+      },
+      {
+        "id": "community",
+        "title": "Maintainer: external contributors on one repository",
+        "threshold": "20 or more unique external contributors with merged pull requests in one repository in the last 12 months",
+        "observed": "Largest maintained repository: 10 unique external contributors with merged PRs in 12 months",
+        "observed_value": {
+          "max_external_contributors_12mo": 10
+        },
+        "status": "not_met",
+        "sources": [
+          "pulls"
+        ]
+      },
+      {
+        "id": "criticality",
+        "title": "Maintainer: OpenSSF criticality score",
+        "threshold": "OpenSSF criticality score of 0.4 or higher for a maintained repository",
+        "observed": "No maintained repository appears in the official OpenSSF Criticality dataset snapshot",
+        "observed_value": {
+          "listed": false,
+          "max_score": null
+        },
+        "status": "unverified",
+        "sources": [
+          "criticality"
+        ],
+        "note": "An absent entry is not a score of 0. The official project stopped updating its hosted dataset after the July 2025 snapshot; no alternative score is invented."
+      },
+      {
+        "id": "ecosystem",
+        "title": "Ecosystem Impact Track (discretionary)",
+        "threshold": "No numeric threshold; explain the project’s ecosystem significance in the application",
+        "observed": "Requires a written explanation and discretionary review",
+        "observed_value": null,
+        "status": "manual",
+        "sources": [
+          "terms",
+          "program"
+        ],
+        "note": "Anthropic evaluates this track based on factors such as downstream dependents, usage breadth, criticality and the applicant’s role."
+      }
+    ],
+    "general": [
+      {
+        "id": "natural_person_age_residence",
+        "title": "Natural person, age of majority, legal residence, not subject to restrictions",
+        "observed": "Cannot be verified from public APIs; manual attestation required",
+        "status": "unverified",
+        "sources": [
+          "terms"
+        ]
+      },
+      {
+        "id": "github_account_age",
+        "title": "GitHub account in good standing and at least two years old",
+        "observed": "Account created 2021-03-04T11:30:29Z (5.82 years); good standing requires manual verification",
+        "status": "met_age_only",
+        "sources": [
+          "account"
+        ],
+        "note": "Only the public account creation date is automatically verified."
+      },
+      {
+        "id": "public_activity_90d",
+        "title": "Public open-source activity in the last 90 days",
+        "observed": "89 qualifying public event(s) in the last 90 days",
+        "status": "met",
+        "sources": [
+          "events"
+        ]
+      },
+      {
+        "id": "osi_project",
+        "title": "Maintain or contribute to a project with an OSI-approved license",
+        "observed": "6 maintained source repositories with a verified OSI-approved license",
+        "status": "met",
+        "sources": [
+          "licenses"
+        ]
+      },
+      {
+        "id": "anthropic_relationship",
+        "title": "Not an Anthropic employee, contractor, agent or immediate household member",
+        "observed": "Cannot be verified from public APIs; manual attestation required",
+        "status": "unverified",
+        "sources": [
+          "terms"
+        ]
+      }
+    ],
+    "overall": {
+      "verified_threshold_routes": [],
+      "has_verified_threshold_route": false,
+      "met_route_count": 0,
+      "maintainer_route_count": 6,
+      "summary": "No numeric threshold route is verified by public data. The program is discretionary; the Ecosystem Impact Track and general manual requirements need review before applying."
+    }
+  },
+  "data_quality": {
+    "errors_count": 0,
+    "dependent_unavailable_repositories": 3,
+    "package_check_failed_count": 0,
+    "criticality_status": "not_listed",
+    "scorecard_available_repositories": 0,
+    "depsdev_indexed_repositories": 0,
+    "events_feed_cap": "GitHub public Events API returns at most 300 events over 90 days; presence is verified, full history is not."
+  }
+}

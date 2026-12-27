@@ -1,0 +1,4556 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T15:51:51.445Z",
+  "sources_checked_at": "2026-12-27T15:51:51.445Z",
+  "source_urls": {
+    "program": "https://claude.com/contact-sales/claude-for-oss",
+    "terms": "https://www.anthropic.com/claude-for-oss-terms",
+    "apply": "https://claude.com/open-source-max",
+    "account": "https://api.github.com/users/saftman",
+    "events": "https://api.github.com/users/saftman/events/public",
+    "external_prs_search": "https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asaftman%20-user%3Asaftman%20merged%3A%3E%3D2025-12-27&type=pullrequests",
+    "dependents": "https://github.com/saftman/streamkit/network/dependents",
+    "packages": "https://github.com/saftman/open-source-qualification/blob/main/report.md#6-package-registry-checks-and-downloads",
+    "registries": "https://github.com/saftman/open-source-qualification/blob/main/methodology.md#package-publishing-and-monthly-downloads",
+    "pulls": "https://github.com/saftman/open-source-qualification/blob/main/report.md#3-maintained-source-repositories",
+    "licenses": "https://github.com/saftman/open-source-qualification/blob/main/report.md#3-maintained-source-repositories",
+    "criticality": "https://github.com/ossf/criticality_score/tree/main/data",
+    "scorecard": "https://api.securityscorecards.dev/",
+    "depsdev": "https://api.deps.dev/"
+  },
+  "official_sources": [
+    {
+      "title": "Claude for Open Source program page",
+      "url": "https://claude.com/contact-sales/claude-for-oss",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "title": "Claude for Open Source Terms and Conditions",
+      "url": "https://www.anthropic.com/claude-for-oss-terms",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "title": "OpenSSF Criticality Score official data archive",
+      "url": "https://github.com/ossf/criticality_score/tree/main/data",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "title": "OpenSSF Scorecard API",
+      "url": "https://api.securityscorecards.dev/",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "title": "deps.dev API",
+      "url": "https://api.deps.dev/",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    }
+  ],
+  "account": {
+    "login": "saftman",
+    "created_at": "2021-03-04T11:30:29Z",
+    "account_age_days": 2124,
+    "account_age_years": 5.82,
+    "public_repositories": 54,
+    "followers": 0
+  },
+  "summary": {
+    "schema_version": 1,
+    "generated_at": "2026-12-27T15:51:51.445Z",
+    "account": {
+      "login": "saftman",
+      "created_at": "2021-03-04T11:30:29Z",
+      "account_age_days": 2124,
+      "account_age_years": 5.82,
+      "public_repositories": 54
+    },
+    "program": {
+      "name": "Claude for Open Source",
+      "program_url": "https://claude.com/contact-sales/claude-for-oss",
+      "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
+      "application_url": "https://claude.com/open-source-max",
+      "rules_checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    "totals": {
+      "public_repositories": 54,
+      "source_repositories": 15,
+      "fork_repositories": 39,
+      "archived_public_repositories": 0,
+      "stars_total": 6,
+      "forks_total": 15,
+      "osi_source_repositories": 6,
+      "unique_contributors": 12,
+      "external_contributors": 11,
+      "external_merged_prs_total": 25,
+      "external_merged_prs_12mo": 25,
+      "external_merged_prs_authored_total": 13,
+      "external_merged_prs_authored_12mo": 13,
+      "max_external_contributors_12mo": 10,
+      "max_external_contributors_repo": "streamkit",
+      "dependent_repositories": 17,
+      "dependent_packages": 1,
+      "dependent_unavailable_repositories": 3,
+      "owned_published_packages": 0,
+      "monthly_downloads_verified": 0,
+      "package_check_failed_count": 0,
+      "releases_total": 4,
+      "release_asset_downloads_total": 59,
+      "commits_90d_total": 137,
+      "public_events_90d": 300,
+      "qualifying_public_events_90d": 89,
+      "account_created_at": "2021-03-04T11:30:29Z",
+      "account_age_days": 2124,
+      "account_age_years": 5.82,
+      "account_older_than_two_years": true
+    },
+    "qualification": {
+      "routes": [
+        {
+          "id": "dependents",
+          "title": "Maintainer: dependent projects or packages",
+          "threshold": "500 dependent repositories OR 100 dependent packages",
+          "observed": "17 dependent repositories; 1 dependent package",
+          "observed_value": {
+            "dependent_repositories": 17,
+            "dependent_packages": 1
+          },
+          "status": "not_met",
+          "sources": [
+            "dependents"
+          ]
+        },
+        {
+          "id": "downloads",
+          "title": "Maintainer: package downloads",
+          "threshold": "200,000 or more combined monthly downloads across public package registries",
+          "observed": "0 verified monthly downloads from owned published packages",
+          "observed_value": {
+            "monthly_downloads_verified": 0
+          },
+          "status": "not_met",
+          "sources": [
+            "packages",
+            "registries"
+          ]
+        },
+        {
+          "id": "foundation",
+          "title": "Maintainer: recognized foundation or language project",
+          "threshold": "Listed committer or maintainer on a recognized foundation or language project",
+          "observed": "No public-API verification; requires manual evidence",
+          "observed_value": null,
+          "status": "unverified",
+          "sources": [
+            "terms"
+          ],
+          "note": "Examples in the official terms include CPython, Rust team, Node.js TSC, Apache PMC, CNCF, Kubernetes, Linux kernel, Django and Rails."
+        },
+        {
+          "id": "external_prs",
+          "title": "Maintainer: merged pull requests in external repositories",
+          "threshold": "100 or more authored pull requests merged into public repositories you do not own in the last 12 months",
+          "observed": "13 merged external pull requests in the last 12 months",
+          "observed_value": {
+            "merged_external_pull_requests_12mo": 13
+          },
+          "status": "not_met",
+          "sources": [
+            "external_prs_search"
+          ]
+        },
+        {
+          "id": "community",
+          "title": "Maintainer: external contributors on one repository",
+          "threshold": "20 or more unique external contributors with merged pull requests in one repository in the last 12 months",
+          "observed": "Largest maintained repository: 10 unique external contributors with merged PRs in 12 months",
+          "observed_value": {
+            "max_external_contributors_12mo": 10
+          },
+          "status": "not_met",
+          "sources": [
+            "pulls"
+          ]
+        },
+        {
+          "id": "criticality",
+          "title": "Maintainer: OpenSSF criticality score",
+          "threshold": "OpenSSF criticality score of 0.4 or higher for a maintained repository",
+          "observed": "No maintained repository appears in the official OpenSSF Criticality dataset snapshot",
+          "observed_value": {
+            "listed": false,
+            "max_score": null
+          },
+          "status": "unverified",
+          "sources": [
+            "criticality"
+          ],
+          "note": "An absent entry is not a score of 0. The official project stopped updating its hosted dataset after the July 2025 snapshot; no alternative score is invented."
+        },
+        {
+          "id": "ecosystem",
+          "title": "Ecosystem Impact Track (discretionary)",
+          "threshold": "No numeric threshold; explain the project’s ecosystem significance in the application",
+          "observed": "Requires a written explanation and discretionary review",
+          "observed_value": null,
+          "status": "manual",
+          "sources": [
+            "terms",
+            "program"
+          ],
+          "note": "Anthropic evaluates this track based on factors such as downstream dependents, usage breadth, criticality and the applicant’s role."
+        }
+      ],
+      "general": [
+        {
+          "id": "natural_person_age_residence",
+          "title": "Natural person, age of majority, legal residence, not subject to restrictions",
+          "observed": "Cannot be verified from public APIs; manual attestation required",
+          "status": "unverified",
+          "sources": [
+            "terms"
+          ]
+        },
+        {
+          "id": "github_account_age",
+          "title": "GitHub account in good standing and at least two years old",
+          "observed": "Account created 2021-03-04T11:30:29Z (5.82 years); good standing requires manual verification",
+          "status": "met_age_only",
+          "sources": [
+            "account"
+          ],
+          "note": "Only the public account creation date is automatically verified."
+        },
+        {
+          "id": "public_activity_90d",
+          "title": "Public open-source activity in the last 90 days",
+          "observed": "89 qualifying public event(s) in the last 90 days",
+          "status": "met",
+          "sources": [
+            "events"
+          ]
+        },
+        {
+          "id": "osi_project",
+          "title": "Maintain or contribute to a project with an OSI-approved license",
+          "observed": "6 maintained source repositories with a verified OSI-approved license",
+          "status": "met",
+          "sources": [
+            "licenses"
+          ]
+        },
+        {
+          "id": "anthropic_relationship",
+          "title": "Not an Anthropic employee, contractor, agent or immediate household member",
+          "observed": "Cannot be verified from public APIs; manual attestation required",
+          "status": "unverified",
+          "sources": [
+            "terms"
+          ]
+        }
+      ],
+      "overall": {
+        "verified_threshold_routes": [],
+        "has_verified_threshold_route": false,
+        "met_route_count": 0,
+        "maintainer_route_count": 6,
+        "summary": "No numeric threshold route is verified by public data. The program is discretionary; the Ecosystem Impact Track and general manual requirements need review before applying."
+      }
+    },
+    "data_quality": {
+      "errors_count": 0,
+      "dependent_unavailable_repositories": 3,
+      "package_check_failed_count": 0,
+      "criticality_status": "not_listed",
+      "scorecard_available_repositories": 0,
+      "depsdev_indexed_repositories": 0,
+      "events_feed_cap": "GitHub public Events API returns at most 300 events over 90 days; presence is verified, full history is not."
+    }
+  },
+  "repositories": {
+    "all": [
+      {
+        "name": "streamkit",
+        "full_name": "saftman/streamkit",
+        "html_url": "https://github.com/saftman/streamkit",
+        "description": "Local open-source dashboard for IRL streaming and OBS: monitor MediaMTX relays (RTMP/SRT), test OBS connections, and build offline HTML overlays.",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 3,
+        "forks": 12,
+        "open_issues": 46,
+        "created_at": "2026-12-25T21:21:37Z",
+        "updated_at": "2026-12-27T15:19:15Z",
+        "pushed_at": "2026-12-27T15:48:44Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": true,
+        "homepage": "https://saftman.github.io/streamkit/",
+        "topics": [
+          "brb",
+          "dashboard",
+          "good-first-issue",
+          "help-wanted",
+          "irl",
+          "irl-streaming",
+          "live-streaming",
+          "mediamtx",
+          "obs-studio",
+          "obs-websocket",
+          "open-source",
+          "python",
+          "rtmp",
+          "self-hosted",
+          "srt",
+          "srtla",
+          "stream-overlays",
+          "streaming",
+          "streaming-tools",
+          "web-dashboard"
+        ],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": "MIT",
+          "evidence_url": "https://github.com/saftman/streamkit/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/streamkit"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "open-source-qualification",
+        "full_name": "saftman/open-source-qualification",
+        "html_url": "https://github.com/saftman/open-source-qualification",
+        "description": "Automated, evidence-based open-source contribution and Claude for Open Source qualification dashboard for saftman.",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T15:32:54Z",
+        "updated_at": "2026-12-27T15:32:56Z",
+        "pushed_at": "2026-12-27T15:32:56Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/open-source-qualification"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "belaUI",
+        "full_name": "saftman/belaUI",
+        "html_url": "https://github.com/saftman/belaUI",
+        "description": "Web interface for BELABOX (Fork)",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T14:30:32Z",
+        "updated_at": "2026-12-27T14:30:33Z",
+        "pushed_at": "2026-12-27T14:48:36Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "GPL-3.0",
+          "name": "GNU General Public License v3.0",
+          "github_api_spdx": "GPL-3.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "OSSDrop",
+        "full_name": "saftman/OSSDrop",
+        "html_url": "https://github.com/saftman/OSSDrop",
+        "description": "Discover and launch open-source software. OSSDrop is a community-curated Product Hunt alternative where developers share projects, find tools, vote, and discuss.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T05:21:29Z",
+        "updated_at": "2026-12-27T05:21:30Z",
+        "pushed_at": "2026-12-27T07:33:40Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://ossdrop.com",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Other",
+          "github_api_spdx": "NOASSERTION",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "youpdated",
+        "full_name": "saftman/youpdated",
+        "html_url": "https://github.com/saftman/youpdated",
+        "description": "Youpdated keeps track of the games, apps, and packages you follow, and lets you know about updates or changes.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:29:07Z",
+        "updated_at": "2026-12-26T01:29:08Z",
+        "pushed_at": "2026-12-27T07:06:35Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://void1-1.github.io/youpdated/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "design-system-atomic",
+        "full_name": "saftman/design-system-atomic",
+        "html_url": "https://github.com/saftman/design-system-atomic",
+        "description": "Claude Code skill: build a design system in your own stack and keep every screen on it, with an audit script.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:02:57Z",
+        "updated_at": "2026-12-25T20:02:57Z",
+        "pushed_at": "2026-12-27T05:28:35Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://apps.adam2d.com/en/skills/design-system-atomic/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "ordo",
+        "full_name": "saftman/ordo",
+        "html_url": "https://github.com/saftman/ordo",
+        "description": "Organização automática, auditável e reversível de arquivos no Linux — o LLM é um classificador restrito, nunca um agente com autoridade sobre o sistema de arquivos",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T21:22:39Z",
+        "updated_at": "2026-12-25T21:22:40Z",
+        "pushed_at": "2026-12-27T05:26:42Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "github_api_spdx": "Apache-2.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "open-apps",
+        "full_name": "saftman/open-apps",
+        "html_url": "https://github.com/saftman/open-apps",
+        "description": "A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T05:22:33Z",
+        "updated_at": "2026-12-27T05:22:34Z",
+        "pushed_at": "2026-12-27T05:25:28Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://openappscout.com",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Other",
+          "github_api_spdx": "NOASSERTION",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "sql-rewrite-scorecard",
+        "full_name": "saftman/sql-rewrite-scorecard",
+        "html_url": "https://github.com/saftman/sql-rewrite-scorecard",
+        "description": "Which SQL rewrites are safe when a column can be NULL? Ten rules proved in Lean 4, a GitHub Action that blocks the unsafe ones, and random queries that compare five SQL engines and found wrong rows in Polars, sqlglot and DataFusion.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:02:59Z",
+        "updated_at": "2026-12-25T20:03:00Z",
+        "pushed_at": "2026-12-27T05:21:24Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://zuhalsicimkaradavut.com/sql-rewrite-scorecard/",
+        "topics": [],
+        "license": {
+          "spdx": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "github_api_spdx": "Apache-2.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "Deixis",
+        "full_name": "saftman/Deixis",
+        "html_url": "https://github.com/saftman/Deixis",
+        "description": "Deixis: small multilingual vision-language model tunes that point, box, drag and refuse on screens. Code, generators and the DeixisBench scorer.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:42:26Z",
+        "updated_at": "2026-12-27T04:42:27Z",
+        "pushed_at": "2026-12-27T05:16:50Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://deixisai.com",
+        "topics": [],
+        "license": {
+          "spdx": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "github_api_spdx": "Apache-2.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "ultramod",
+        "full_name": "saftman/ultramod",
+        "html_url": "https://github.com/saftman/ultramod",
+        "description": "Mod pack for Claude Code: shows usage limits, adds undo for risky commands, keeps secrets out of the model's view. Ten mods in one plugin.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:42:28Z",
+        "updated_at": "2026-12-27T04:42:29Z",
+        "pushed_at": "2026-12-27T05:04:13Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://ultramod.mertkayacs.com",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "DockSec",
+        "full_name": "saftman/DockSec",
+        "html_url": "https://github.com/saftman/DockSec",
+        "description": "AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:41:08Z",
+        "updated_at": "2026-12-27T04:41:09Z",
+        "pushed_at": "2026-12-27T04:59:45Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://owasp.github.io/DockSec/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-streaming-tools",
+        "full_name": "saftman/awesome-streaming-tools",
+        "html_url": "https://github.com/saftman/awesome-streaming-tools",
+        "description": "Awesome Streaming Tools",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:44:10Z",
+        "updated_at": "2026-12-27T04:44:11Z",
+        "pushed_at": "2026-12-27T04:56:16Z",
+        "default_branch": "master",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://gist.github.com/juancarlospaco/37da34ed13a609663f55f4466c4dbc3e",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-video",
+        "full_name": "saftman/awesome-video",
+        "html_url": "https://github.com/saftman/awesome-video",
+        "description": "A curated list of awesome streaming video tools, frameworks, libraries, and learning resources.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:46:26Z",
+        "updated_at": "2026-12-27T04:46:26Z",
+        "pushed_at": "2026-12-27T04:46:41Z",
+        "default_branch": "master",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://awesome.video",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Creative Commons Zero v1.0 Universal",
+          "github_api_spdx": "CC0-1.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-twitch-stuff",
+        "full_name": "saftman/awesome-twitch-stuff",
+        "html_url": "https://github.com/saftman/awesome-twitch-stuff",
+        "description": "A list of awesome Twitch/streaming-related tools",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:44:03Z",
+        "updated_at": "2026-12-27T04:44:03Z",
+        "pushed_at": "2026-12-27T04:45:22Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-broadcasting",
+        "full_name": "saftman/awesome-broadcasting",
+        "html_url": "https://github.com/saftman/awesome-broadcasting",
+        "description": "A curated list of amazingly awesome open source resources related to broadcast technologies",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:43:52Z",
+        "updated_at": "2026-12-27T04:43:53Z",
+        "pushed_at": "2026-12-27T04:45:13Z",
+        "default_branch": "master",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "http://ebu.io/opensource",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Other",
+          "github_api_spdx": "NOASSERTION",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-twitch",
+        "full_name": "saftman/awesome-twitch",
+        "html_url": "https://github.com/saftman/awesome-twitch",
+        "description": "A list of awesome twitch streaming tools",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:43:42Z",
+        "updated_at": "2026-12-27T04:43:42Z",
+        "pushed_at": "2026-12-27T04:45:01Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-irl-streaming",
+        "full_name": "saftman/awesome-irl-streaming",
+        "html_url": "https://github.com/saftman/awesome-irl-streaming",
+        "description": "A curated list of resources, tools, and guides for IRL streamers.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:29:47Z",
+        "updated_at": "2026-12-27T04:29:48Z",
+        "pushed_at": "2026-12-27T04:30:24Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://irlhost.gg",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "awesome-obs",
+        "full_name": "saftman/awesome-obs",
+        "html_url": "https://github.com/saftman/awesome-obs",
+        "description": "Open-source software for video recording and live streaming.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T04:25:39Z",
+        "updated_at": "2026-12-27T04:25:40Z",
+        "pushed_at": "2026-12-27T04:26:59Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Creative Commons Zero v1.0 Universal",
+          "github_api_spdx": "CC0-1.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "realfit",
+        "full_name": "saftman/realfit",
+        "html_url": "https://github.com/saftman/realfit",
+        "description": "Offline-first Android fitness journal in Kotlin and Jetpack Compose. Health Connect, BLE heart rate and experimental Xiaomi S200 support.",
+        "fork": false,
+        "archived": false,
+        "language": "Kotlin",
+        "stars": 1,
+        "forks": 1,
+        "open_issues": 19,
+        "created_at": "2026-12-26T17:40:31Z",
+        "updated_at": "2026-12-26T18:05:00Z",
+        "pushed_at": "2026-12-27T02:54:49Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "GPL-3.0",
+          "name": "GNU General Public License v3.0",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "GPL-3.0",
+          "manifest_license": null,
+          "evidence_url": "https://github.com/saftman/realfit/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/realfit"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "saftman",
+        "full_name": "saftman/saftman",
+        "html_url": "https://github.com/saftman/saftman",
+        "description": "Selected projects and open-source contributions by realtm.",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:29:58Z",
+        "updated_at": "2026-12-26T01:29:59Z",
+        "pushed_at": "2026-12-27T02:54:46Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/saftman"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "devcontainer-features",
+        "full_name": "saftman/devcontainer-features",
+        "html_url": "https://github.com/saftman/devcontainer-features",
+        "description": "Anthropic Dev Container Features, including Claude Code CLI",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:49:43Z",
+        "updated_at": "2026-12-26T01:49:43Z",
+        "pushed_at": "2026-12-26T01:49:48Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "claude-cookbooks",
+        "full_name": "saftman/claude-cookbooks",
+        "html_url": "https://github.com/saftman/claude-cookbooks",
+        "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:46:35Z",
+        "updated_at": "2026-12-26T01:46:36Z",
+        "pushed_at": "2026-12-26T01:46:41Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "branchweft",
+        "full_name": "saftman/branchweft",
+        "html_url": "https://github.com/saftman/branchweft",
+        "description": "Review only what changed since your last pull request review. Inspect branch history and worktree changes with a local Git CLI and offline interactive HTML reports.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:36:09Z",
+        "updated_at": "2026-12-26T01:36:09Z",
+        "pushed_at": "2026-12-26T01:36:26Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://metraflaxtech-png.github.io/branchweft/overview.html",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "occupancy-engine",
+        "full_name": "saftman/occupancy-engine",
+        "html_url": "https://github.com/saftman/occupancy-engine",
+        "description": "Track live and historical headcounts with late arrivals, anonymous counts and stale-visit warnings. / 遅延到着や退場漏れを考慮して現在・過去の在場人数を集計します。",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:30:09Z",
+        "updated_at": "2026-12-26T01:30:10Z",
+        "pushed_at": "2026-12-26T01:30:14Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://takumi-dev.github.io/occupancy-engine/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "entry-exit-fixtures",
+        "full_name": "saftman/entry-exit-fixtures",
+        "html_url": "https://github.com/saftman/entry-exit-fixtures",
+        "description": "Generate repeatable check-in failures, delayed delivery and clean reference logs for tests.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:29:58Z",
+        "updated_at": "2026-12-26T01:29:59Z",
+        "pushed_at": "2026-12-26T01:30:03Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://takumi-dev.github.io/entry-exit-fixtures/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "Pillow",
+        "full_name": "saftman/Pillow",
+        "html_url": "https://github.com/saftman/Pillow",
+        "description": "Python Imaging Library (fork)",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:11:08Z",
+        "updated_at": "2026-12-26T01:11:09Z",
+        "pushed_at": "2026-12-26T01:28:22Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://python-pillow.org",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Other",
+          "github_api_spdx": "NOASSERTION",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "AutonomousVehicleControlBeginnersGuide",
+        "full_name": "saftman/AutonomousVehicleControlBeginnersGuide",
+        "html_url": "https://github.com/saftman/AutonomousVehicleControlBeginnersGuide",
+        "description": "Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:21:00Z",
+        "updated_at": "2026-12-26T01:21:01Z",
+        "pushed_at": "2026-12-26T01:23:20Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://shisatoyano.github.io/AutonomousVehicleControlBeginnersGuide/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "module-script-html",
+        "full_name": "saftman/module-script-html",
+        "html_url": "https://github.com/saftman/module-script-html",
+        "description": "Reload a browser tab once when a module script is served as HTML after a deploy.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:22:58Z",
+        "updated_at": "2026-12-26T01:22:59Z",
+        "pushed_at": "2026-12-26T01:23:03Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "retrocam",
+        "full_name": "saftman/retrocam",
+        "html_url": "https://github.com/saftman/retrocam",
+        "description": "Media-processing tool for applying configurable visual presets to video",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T21:28:01Z",
+        "updated_at": "2026-12-25T21:28:01Z",
+        "pushed_at": "2026-12-25T21:28:09Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://quangshuynh.github.io/retrocam/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "doc-kit",
+        "full_name": "saftman/doc-kit",
+        "html_url": "https://github.com/saftman/doc-kit",
+        "description": "Node.js's tooling for API generation",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T21:26:14Z",
+        "updated_at": "2026-12-25T21:26:15Z",
+        "pushed_at": "2026-12-25T21:26:22Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://doc-kit.nodejs.org/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "Musical-Match-Saga",
+        "full_name": "saftman/Musical-Match-Saga",
+        "html_url": "https://github.com/saftman/Musical-Match-Saga",
+        "description": "A musical match-3 game for desktop and mobile browsers. Swap notes and symbols to clear the board, complete level objectives and beat the clock.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T21:25:13Z",
+        "updated_at": "2026-12-25T21:25:13Z",
+        "pushed_at": "2026-12-25T21:25:25Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://hannahro15.github.io/Musical-Match-Saga/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "ridgehop",
+        "full_name": "saftman/ridgehop",
+        "html_url": "https://github.com/saftman/ridgehop",
+        "description": "Will your LoRa link reach? If not, where to hop. MCP server: real terrain + ITM, Meshtastic presets, repeater suggestions.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T21:23:23Z",
+        "updated_at": "2026-12-25T21:23:24Z",
+        "pushed_at": "2026-12-25T21:24:12Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://ridgehop.org",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "RelayGo",
+        "full_name": "saftman/RelayGo",
+        "html_url": "https://github.com/saftman/RelayGo",
+        "description": "An open-source, community-driven directory for discovering and comparing AI API relay services.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:51:02Z",
+        "updated_at": "2026-12-25T20:51:02Z",
+        "pushed_at": "2026-12-25T20:51:07Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "simpleobsws",
+        "full_name": "saftman/simpleobsws",
+        "html_url": "https://github.com/saftman/simpleobsws",
+        "description": "A simple obs-websocket library in async Python for people who just want JSON output.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:36:00Z",
+        "updated_at": "2026-12-25T20:36:00Z",
+        "pushed_at": "2026-12-25T20:36:15Z",
+        "default_branch": "master",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "irl-toolkit",
+        "full_name": "saftman/irl-toolkit",
+        "html_url": "https://github.com/saftman/irl-toolkit",
+        "description": "Small offline tools for everyday text and link tasks (Python, zero dependencies)",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:11:56Z",
+        "updated_at": "2026-12-25T20:12:19Z",
+        "pushed_at": "2026-12-25T20:13:07Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": "MIT",
+          "evidence_url": "https://github.com/saftman/irl-toolkit/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/irl-toolkit"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "es3d",
+        "full_name": "saftman/es3d",
+        "html_url": "https://github.com/saftman/es3d",
+        "description": "Extensible Scalable 3D",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:36:02Z",
+        "updated_at": "2026-12-25T20:36:02Z",
+        "pushed_at": "2026-12-25T20:11:26Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "http://es3d.org/",
+        "topics": [],
+        "license": {
+          "spdx": "Apache-2.0",
+          "name": "Apache License 2.0",
+          "github_api_spdx": "Apache-2.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "FastMDXplora",
+        "full_name": "saftman/FastMDXplora",
+        "html_url": "https://github.com/saftman/FastMDXplora",
+        "description": "Software for automated molecular dynamics exploration",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:03:01Z",
+        "updated_at": "2026-12-25T20:03:02Z",
+        "pushed_at": "2026-12-25T20:09:33Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://github.com/aai-research-lab/fastmdxplora",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "SELLABLE",
+        "full_name": "saftman/SELLABLE",
+        "html_url": "https://github.com/saftman/SELLABLE",
+        "description": "Check whether an AI agent can buy from your online store. Also tests shopping agents against signed budgets. Free and open source, no account needed.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:03:06Z",
+        "updated_at": "2026-12-25T20:03:07Z",
+        "pushed_at": "2026-12-25T20:04:46Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://sellable-mcp.vercel.app/",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "github_api_spdx": "MIT",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "fullstack-audit-skill",
+        "full_name": "saftman/fullstack-audit-skill",
+        "html_url": "https://github.com/saftman/fullstack-audit-skill",
+        "description": "Claude skill that finds evidence-backed security vulnerabilities and frontend bugs in web apps, with proof, severity and fixes. React/Next.js, Node, Python, PHP, Supabase/Firebase.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:03:04Z",
+        "updated_at": "2026-12-25T20:03:05Z",
+        "pushed_at": "2026-12-25T20:04:43Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "Crust",
+        "full_name": "saftman/Crust",
+        "html_url": "https://github.com/saftman/Crust",
+        "description": "A new proof-oriented, Rust-inspired programming language and standard library for blockchain and finance.🦞solana formal-verification smart-contracts programming-language compiler sbpf z3 lean4 developer-tools blockchain",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:03:03Z",
+        "updated_at": "2026-12-25T20:03:03Z",
+        "pushed_at": "2026-12-25T20:04:40Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": "Other",
+          "github_api_spdx": "NOASSERTION",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "mcrender",
+        "full_name": "saftman/mcrender",
+        "html_url": "https://github.com/saftman/mcrender",
+        "description": "Free & open-source Minecraft thumbnail maker and 3D skin renderer. Unlimited local renders, cinematic effects, custom poses and no subscriptions.",
+        "fork": false,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T12:35:23Z",
+        "updated_at": "2026-12-26T00:07:02Z",
+        "pushed_at": "2026-12-13T12:51:54Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "https://wappla.de",
+        "topics": [
+          "3d-renderer",
+          "content-creation",
+          "minecraft",
+          "minecraft-renderer",
+          "minecraft-skin",
+          "minecraft-thumbnail-maker",
+          "minecraft-tools",
+          "open-source",
+          "threejs",
+          "thumbnail-maker",
+          "thumbnail-maker-studio",
+          "typescript",
+          "windows",
+          "youtube-thumbnails",
+          "youtube-thumbnails-generator"
+        ],
+        "license": {
+          "spdx": "GPL-3.0-or-later",
+          "name": "GNU General Public License v3.0 or later",
+          "osi_approved": true,
+          "source": "package_manifest",
+          "github_api_spdx": "NOASSERTION",
+          "manifest_license": "GPL-3.0-or-later",
+          "evidence_url": "https://github.com/saftman/mcrender/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/mcrender"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "nrc-server-mappings",
+        "full_name": "saftman/nrc-server-mappings",
+        "html_url": "https://github.com/saftman/nrc-server-mappings",
+        "description": "Official Server Mappings for the NoRisk Client. Used for pretty Servers :)",
+        "fork": true,
+        "archived": false,
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2025-08-19T13:09:05Z",
+        "updated_at": "2025-08-19T13:10:05Z",
+        "pushed_at": "2025-08-19T13:10:01Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "GPL-3.0",
+          "name": "GNU General Public License v3.0",
+          "github_api_spdx": "GPL-3.0",
+          "source": "github_license_api",
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "sc5_360",
+        "full_name": "saftman/sc5_360",
+        "html_url": "https://github.com/saftman/sc5_360",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2025-02-15T15:22:46Z",
+        "updated_at": "2025-02-15T15:23:43Z",
+        "pushed_at": "2025-02-15T15:23:40Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/sc5_360"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "transcriber-fakeyou",
+        "full_name": "saftman/transcriber-fakeyou",
+        "html_url": "https://github.com/saftman/transcriber-fakeyou",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-06-17T14:37:37Z",
+        "updated_at": "2023-09-03T04:37:39Z",
+        "pushed_at": "2023-10-25T01:32:44Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": null,
+          "evidence_url": "https://github.com/saftman/transcriber-fakeyou/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/transcriber-fakeyou"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "projecta",
+        "full_name": "saftman/projecta",
+        "html_url": "https://github.com/saftman/projecta",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-09-11T18:07:19Z",
+        "updated_at": "2023-09-11T18:09:46Z",
+        "pushed_at": "2023-09-11T18:11:47Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": "MIT",
+          "evidence_url": "https://github.com/saftman/projecta/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/projecta"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "mc-server-logger-dc",
+        "full_name": "saftman/mc-server-logger-dc",
+        "html_url": "https://github.com/saftman/mc-server-logger-dc",
+        "description": "here you can log join / leave and some infos of your server on discord",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-06-29T21:19:32Z",
+        "updated_at": "2023-06-29T21:20:15Z",
+        "pushed_at": "2023-06-30T16:26:08Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/mc-server-logger-dc"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "realtm",
+        "full_name": "saftman/realtm",
+        "html_url": "https://github.com/saftman/realtm",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-06-20T07:21:35Z",
+        "updated_at": "2023-06-20T07:21:35Z",
+        "pushed_at": "2023-06-20T07:24:17Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/realtm"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "streams",
+        "full_name": "saftman/streams",
+        "html_url": "https://github.com/saftman/streams",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "Batchfile",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-11-20T05:06:55Z",
+        "updated_at": "2021-11-20T05:11:26Z",
+        "pushed_at": "2021-11-20T05:11:24Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/streams"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "ytstreams",
+        "full_name": "saftman/ytstreams",
+        "html_url": "https://github.com/saftman/ytstreams",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-11-20T05:06:41Z",
+        "updated_at": "2021-11-20T05:06:41Z",
+        "pushed_at": "2021-11-20T05:06:42Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/ytstreams"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "fake-discord-nitro",
+        "full_name": "saftman/fake-discord-nitro",
+        "html_url": "https://github.com/saftman/fake-discord-nitro",
+        "description": "A discord nitro fake thingy",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 2,
+        "open_issues": 0,
+        "created_at": "2021-12-08T06:02:28Z",
+        "updated_at": "2022-05-04T00:02:14Z",
+        "pushed_at": "2021-11-08T02:29:28Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://its-pablo.github.io/discorl-app/",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/fake-discord-nitro"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "Discord-Fake-Mute-Deafen-Plugin",
+        "full_name": "saftman/Discord-Fake-Mute-Deafen-Plugin",
+        "html_url": "https://github.com/saftman/Discord-Fake-Mute-Deafen-Plugin",
+        "description": "",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-12-02T03:55:19Z",
+        "updated_at": "2021-12-02T03:55:19Z",
+        "pushed_at": "2021-05-13T19:24:50Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      },
+      {
+        "name": "DiscordBot",
+        "full_name": "saftman/DiscordBot",
+        "html_url": "https://github.com/saftman/DiscordBot",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-04-14T08:16:04Z",
+        "updated_at": "2021-04-14T08:16:04Z",
+        "pushed_at": "2021-04-14T08:16:05Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/DiscordBot"
+        },
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "discord-webhooks",
+        "full_name": "saftman/discord-webhooks",
+        "html_url": "https://github.com/saftman/discord-webhooks",
+        "description": "Make webhook stuff.",
+        "fork": true,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-12-08T06:20:08Z",
+        "updated_at": "2021-12-08T06:20:10Z",
+        "pushed_at": "2020-11-14T02:34:38Z",
+        "default_branch": "master",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "github_api_spdx": null,
+          "source": null,
+          "evidence_url": null,
+          "osi_approved": false,
+          "manifest_license": null
+        }
+      }
+    ],
+    "maintained": [
+      {
+        "name": "streamkit",
+        "full_name": "saftman/streamkit",
+        "html_url": "https://github.com/saftman/streamkit",
+        "description": "Local open-source dashboard for IRL streaming and OBS: monitor MediaMTX relays (RTMP/SRT), test OBS connections, and build offline HTML overlays.",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 3,
+        "forks": 12,
+        "open_issues": 46,
+        "created_at": "2026-12-25T21:21:37Z",
+        "updated_at": "2026-12-27T15:19:15Z",
+        "pushed_at": "2026-12-27T15:48:44Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": true,
+        "homepage": "https://saftman.github.io/streamkit/",
+        "topics": [
+          "brb",
+          "dashboard",
+          "good-first-issue",
+          "help-wanted",
+          "irl",
+          "irl-streaming",
+          "live-streaming",
+          "mediamtx",
+          "obs-studio",
+          "obs-websocket",
+          "open-source",
+          "python",
+          "rtmp",
+          "self-hosted",
+          "srt",
+          "srtla",
+          "stream-overlays",
+          "streaming",
+          "streaming-tools",
+          "web-dashboard"
+        ],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": "MIT",
+          "evidence_url": "https://github.com/saftman/streamkit/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/streamkit"
+        },
+        "contributors": {
+          "unique_contributors": 11,
+          "external_contributors": 10,
+          "bot_contributors": 2,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "aaqilmohamedkt",
+            "codewithshreyasshetty",
+            "diyaahh-18",
+            "elmehdibajji45-lang",
+            "moaedsamer",
+            "saftman",
+            "ShashankS1011",
+            "shi1720",
+            "THEclaudi1",
+            "umarcodes",
+            "zaiduuxd"
+          ],
+          "external_contributor_logins": [
+            "aaqilmohamedkt",
+            "codewithshreyasshetty",
+            "diyaahh-18",
+            "elmehdibajji45-lang",
+            "moaedsamer",
+            "ShashankS1011",
+            "shi1720",
+            "THEclaudi1",
+            "umarcodes",
+            "zaiduuxd"
+          ],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 74,
+            "top_share": 0.6757,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 50,
+                "share": 0.6757
+              },
+              {
+                "login": "zaiduuxd",
+                "contributions": 5,
+                "share": 0.0676
+              },
+              {
+                "login": "aaqilmohamedkt",
+                "contributions": 3,
+                "share": 0.0405
+              },
+              {
+                "login": "elmehdibajji45-lang",
+                "contributions": 3,
+                "share": 0.0405
+              },
+              {
+                "login": "THEclaudi1",
+                "contributions": 3,
+                "share": 0.0405
+              },
+              {
+                "login": "diyaahh-18",
+                "contributions": 2,
+                "share": 0.027
+              },
+              {
+                "login": "ShashankS1011",
+                "contributions": 2,
+                "share": 0.027
+              },
+              {
+                "login": "codewithshreyasshetty",
+                "contributions": 2,
+                "share": 0.027
+              },
+              {
+                "login": "moaedsamer",
+                "contributions": 2,
+                "share": 0.027
+              },
+              {
+                "login": "shi1720",
+                "contributions": 1,
+                "share": 0.0135
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 110,
+          "external_merged_prs_total": 24,
+          "external_merged_prs_12mo": 24,
+          "unique_external_pr_authors_total": 10,
+          "unique_external_pr_authors_12mo": [
+            "aaqilmohamedkt",
+            "codewithshreyasshetty",
+            "diyaahh-18",
+            "elmehdibajji45-lang",
+            "moaedsamer",
+            "ShashankS1011",
+            "shi1720",
+            "THEclaudi1",
+            "umarcodes",
+            "zaiduuxd"
+          ],
+          "external_merged_prs": [
+            {
+              "number": 194,
+              "title": "feat: use empty-state kit in Alerts (Fixes #175)",
+              "author": "diyaahh-18",
+              "merged_at": "2026-12-27T14:32:27Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/194"
+            },
+            {
+              "number": 193,
+              "title": "ci: add first dashboard browser smoke test",
+              "author": "codewithshreyasshetty",
+              "merged_at": "2026-12-27T14:32:22Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/193"
+            },
+            {
+              "number": 170,
+              "title": "feat(cli): add --text-source option to streamkit brb",
+              "author": "elmehdibajji45-lang",
+              "merged_at": "2026-12-27T13:30:51Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/170"
+            },
+            {
+              "number": 167,
+              "title": "docs: add dashboard empty-state design kit (Fixes #68)",
+              "author": "diyaahh-18",
+              "merged_at": "2026-12-27T13:08:22Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/167"
+            },
+            {
+              "number": 158,
+              "title": "docs(obs): verify BRB scene collection import on Windows OBS 33.0.3",
+              "author": "elmehdibajji45-lang",
+              "merged_at": "2026-12-27T12:48:11Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/158"
+            },
+            {
+              "number": 152,
+              "title": "test: add dashboard server static file and HTTP edge-case tests",
+              "author": "codewithshreyasshetty",
+              "merged_at": "2026-12-27T06:21:42Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/152"
+            },
+            {
+              "number": 153,
+              "title": "docs: add troubleshooting guide",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-27T06:21:28Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/153"
+            },
+            {
+              "number": 154,
+              "title": "ci: verify installed CLI version against wheel metadata",
+              "author": "shi1720",
+              "merged_at": "2026-12-27T06:20:50Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/154"
+            },
+            {
+              "number": 137,
+              "title": "docs: expand troubleshooting guide with offline checks",
+              "author": "THEclaudi1",
+              "merged_at": "2026-12-27T03:48:15Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/137"
+            },
+            {
+              "number": 123,
+              "title": "docs: add ingest, preset and watchdog CLI reference",
+              "author": "THEclaudi1",
+              "merged_at": "2026-12-27T02:29:44Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/123"
+            },
+            {
+              "number": 124,
+              "title": "docs: add accessibility guide",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-27T02:29:18Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/124"
+            },
+            {
+              "number": 117,
+              "title": "docs: add StreamKit social preview banner",
+              "author": "umarcodes",
+              "merged_at": "2026-12-26T22:29:19Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/117"
+            },
+            {
+              "number": 119,
+              "title": "docs: add frequently asked questions",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-26T22:26:42Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/119"
+            },
+            {
+              "number": 113,
+              "title": "docs: add a tested CLI subcommand contributor recipe",
+              "author": "THEclaudi1",
+              "merged_at": "2026-12-26T20:44:49Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/113"
+            },
+            {
+              "number": 114,
+              "title": "docs: add support guide",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-26T20:14:53Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/114"
+            },
+            {
+              "number": 103,
+              "title": "test: guard dashboard against simulated controls",
+              "author": "ShashankS1011",
+              "merged_at": "2026-12-26T20:14:06Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/103"
+            },
+            {
+              "number": 104,
+              "title": "feat(dashboard): add ingest settings and disable unconfigured controls",
+              "author": "ShashankS1011",
+              "merged_at": "2026-12-26T18:05:02Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/104"
+            },
+            {
+              "number": 100,
+              "title": "docs: add architecture diagram and module map",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-26T02:24:25Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/100"
+            },
+            {
+              "number": 11,
+              "title": "test(cli): add brb --out, --image, and error exit code tests",
+              "author": "elmehdibajji45-lang",
+              "merged_at": "2026-12-25T23:40:57Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/11"
+            },
+            {
+              "number": 31,
+              "title": "test: add unit tests for release tooling scripts",
+              "author": "aaqilmohamedkt",
+              "merged_at": "2026-12-25T23:12:51Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/31"
+            },
+            {
+              "number": 16,
+              "title": "feat(presets): add vertical (portrait) bitrate presets",
+              "author": "aaqilmohamedkt",
+              "merged_at": "2026-12-25T22:06:07Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/16"
+            },
+            {
+              "number": 19,
+              "title": "fix(ingest): keep RTMP query parameters when masking",
+              "author": "aaqilmohamedkt",
+              "merged_at": "2026-12-25T21:55:32Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/19"
+            },
+            {
+              "number": 15,
+              "title": "feat(dashboard): add keyboard shortcuts and help dialog",
+              "author": "moaedsamer",
+              "merged_at": "2026-12-25T21:50:13Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/15"
+            },
+            {
+              "number": 10,
+              "title": "feat: add streamkit watchdog CLI subcommand",
+              "author": "moaedsamer",
+              "merged_at": "2026-12-25T21:47:57Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/10"
+            }
+          ],
+          "external_merged_prs_12mo_list": [
+            {
+              "number": 194,
+              "title": "feat: use empty-state kit in Alerts (Fixes #175)",
+              "author": "diyaahh-18",
+              "merged_at": "2026-12-27T14:32:27Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/194"
+            },
+            {
+              "number": 193,
+              "title": "ci: add first dashboard browser smoke test",
+              "author": "codewithshreyasshetty",
+              "merged_at": "2026-12-27T14:32:22Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/193"
+            },
+            {
+              "number": 170,
+              "title": "feat(cli): add --text-source option to streamkit brb",
+              "author": "elmehdibajji45-lang",
+              "merged_at": "2026-12-27T13:30:51Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/170"
+            },
+            {
+              "number": 167,
+              "title": "docs: add dashboard empty-state design kit (Fixes #68)",
+              "author": "diyaahh-18",
+              "merged_at": "2026-12-27T13:08:22Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/167"
+            },
+            {
+              "number": 158,
+              "title": "docs(obs): verify BRB scene collection import on Windows OBS 33.0.3",
+              "author": "elmehdibajji45-lang",
+              "merged_at": "2026-12-27T12:48:11Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/158"
+            },
+            {
+              "number": 152,
+              "title": "test: add dashboard server static file and HTTP edge-case tests",
+              "author": "codewithshreyasshetty",
+              "merged_at": "2026-12-27T06:21:42Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/152"
+            },
+            {
+              "number": 153,
+              "title": "docs: add troubleshooting guide",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-27T06:21:28Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/153"
+            },
+            {
+              "number": 154,
+              "title": "ci: verify installed CLI version against wheel metadata",
+              "author": "shi1720",
+              "merged_at": "2026-12-27T06:20:50Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/154"
+            },
+            {
+              "number": 137,
+              "title": "docs: expand troubleshooting guide with offline checks",
+              "author": "THEclaudi1",
+              "merged_at": "2026-12-27T03:48:15Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/137"
+            },
+            {
+              "number": 123,
+              "title": "docs: add ingest, preset and watchdog CLI reference",
+              "author": "THEclaudi1",
+              "merged_at": "2026-12-27T02:29:44Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/123"
+            },
+            {
+              "number": 124,
+              "title": "docs: add accessibility guide",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-27T02:29:18Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/124"
+            },
+            {
+              "number": 117,
+              "title": "docs: add StreamKit social preview banner",
+              "author": "umarcodes",
+              "merged_at": "2026-12-26T22:29:19Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/117"
+            },
+            {
+              "number": 119,
+              "title": "docs: add frequently asked questions",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-26T22:26:42Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/119"
+            },
+            {
+              "number": 113,
+              "title": "docs: add a tested CLI subcommand contributor recipe",
+              "author": "THEclaudi1",
+              "merged_at": "2026-12-26T20:44:49Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/113"
+            },
+            {
+              "number": 114,
+              "title": "docs: add support guide",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-26T20:14:53Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/114"
+            },
+            {
+              "number": 103,
+              "title": "test: guard dashboard against simulated controls",
+              "author": "ShashankS1011",
+              "merged_at": "2026-12-26T20:14:06Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/103"
+            },
+            {
+              "number": 104,
+              "title": "feat(dashboard): add ingest settings and disable unconfigured controls",
+              "author": "ShashankS1011",
+              "merged_at": "2026-12-26T18:05:02Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/104"
+            },
+            {
+              "number": 100,
+              "title": "docs: add architecture diagram and module map",
+              "author": "zaiduuxd",
+              "merged_at": "2026-12-26T02:24:25Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/100"
+            },
+            {
+              "number": 11,
+              "title": "test(cli): add brb --out, --image, and error exit code tests",
+              "author": "elmehdibajji45-lang",
+              "merged_at": "2026-12-25T23:40:57Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/11"
+            },
+            {
+              "number": 31,
+              "title": "test: add unit tests for release tooling scripts",
+              "author": "aaqilmohamedkt",
+              "merged_at": "2026-12-25T23:12:51Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/31"
+            },
+            {
+              "number": 16,
+              "title": "feat(presets): add vertical (portrait) bitrate presets",
+              "author": "aaqilmohamedkt",
+              "merged_at": "2026-12-25T22:06:07Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/16"
+            },
+            {
+              "number": 19,
+              "title": "fix(ingest): keep RTMP query parameters when masking",
+              "author": "aaqilmohamedkt",
+              "merged_at": "2026-12-25T21:55:32Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/19"
+            },
+            {
+              "number": 15,
+              "title": "feat(dashboard): add keyboard shortcuts and help dialog",
+              "author": "moaedsamer",
+              "merged_at": "2026-12-25T21:50:13Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/15"
+            },
+            {
+              "number": 10,
+              "title": "feat: add streamkit watchdog CLI subcommand",
+              "author": "moaedsamer",
+              "merged_at": "2026-12-25T21:47:57Z",
+              "html_url": "https://github.com/saftman/streamkit/pull/10"
+            }
+          ]
+        },
+        "releases": {
+          "releases_total": 3,
+          "releases_12mo": 3,
+          "prereleases_total": 3,
+          "asset_downloads_total": 54,
+          "latest_release": {
+            "tag_name": "v0.3.0-alpha",
+            "name": "StreamKit v0.3.0-alpha",
+            "html_url": "https://github.com/saftman/streamkit/releases/tag/v0.3.0-alpha",
+            "published_at": "2026-12-26T18:32:30Z",
+            "prerelease": true,
+            "asset_count": 12,
+            "asset_downloads": 15
+          },
+          "releases": [
+            {
+              "tag_name": "v0.3.0-alpha",
+              "name": "StreamKit v0.3.0-alpha",
+              "html_url": "https://github.com/saftman/streamkit/releases/tag/v0.3.0-alpha",
+              "published_at": "2026-12-26T18:32:30Z",
+              "prerelease": true,
+              "asset_count": 12,
+              "asset_downloads": 15
+            },
+            {
+              "tag_name": "v0.1.0-alpha",
+              "name": "StreamKit v0.1.0-alpha",
+              "html_url": "https://github.com/saftman/streamkit/releases/tag/v0.1.0-alpha",
+              "published_at": "2026-12-26T14:12:54Z",
+              "prerelease": true,
+              "asset_count": 9,
+              "asset_downloads": 24
+            },
+            {
+              "tag_name": "v0.2.0-alpha",
+              "name": "StreamKit v0.2.0-alpha",
+              "html_url": "https://github.com/saftman/streamkit/releases/tag/v0.2.0-alpha",
+              "published_at": "2026-12-26T02:28:45Z",
+              "prerelease": true,
+              "asset_count": 12,
+              "asset_downloads": 15
+            }
+          ]
+        },
+        "commits_90d": {
+          "count": 116,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/streamkit/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 100,
+          "files": [
+            "code_of_conduct",
+            "code_of_conduct_file",
+            "contributing",
+            "license",
+            "pull_request_template",
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/streamkit/community/profile"
+        },
+        "dependents": {
+          "repositories": 17,
+          "packages": 1,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/streamkit/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/streamkit",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fstreamkit",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [
+          {
+            "path": "pyproject.toml",
+            "ecosystem": "pypi",
+            "registry": "PyPI",
+            "name": "streamkit",
+            "declared_private": false,
+            "manifest_license": "MIT"
+          }
+        ],
+        "packages": [
+          {
+            "repo": "streamkit",
+            "registry": "PyPI",
+            "name": "streamkit",
+            "declared_private": false,
+            "status": "name_collision",
+            "monthly_downloads": null,
+            "total_downloads": null,
+            "note": "A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads.",
+            "registry_url": "https://pypi.org/project/streamkit/",
+            "checked_at": "2026-12-27T15:51:51.445Z",
+            "ownership_check": {
+              "expected_url_fragment": "github.com/saftman/streamkit",
+              "linked_urls_checked": 2
+            }
+          }
+        ],
+        "tree_paths_count": 178,
+        "license_path": "LICENSE",
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "open-source-qualification",
+        "full_name": "saftman/open-source-qualification",
+        "html_url": "https://github.com/saftman/open-source-qualification",
+        "description": "Automated, evidence-based open-source contribution and Claude for Open Source qualification dashboard for saftman.",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-27T15:32:54Z",
+        "updated_at": "2026-12-27T15:32:56Z",
+        "pushed_at": "2026-12-27T15:32:56Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/open-source-qualification"
+        },
+        "contributors": {
+          "unique_contributors": 0,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": null,
+            "total_contributions": 0,
+            "top_share": null,
+            "authors": []
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/open-source-qualification/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 14,
+          "files": [],
+          "source_url": "https://api.github.com/repos/saftman/open-source-qualification/community/profile"
+        },
+        "dependents": {
+          "repositories": null,
+          "packages": null,
+          "status": "unavailable",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/open-source-qualification/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/open-source-qualification",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fopen-source-qualification",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 0,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "realfit",
+        "full_name": "saftman/realfit",
+        "html_url": "https://github.com/saftman/realfit",
+        "description": "Offline-first Android fitness journal in Kotlin and Jetpack Compose. Health Connect, BLE heart rate and experimental Xiaomi S200 support.",
+        "fork": false,
+        "archived": false,
+        "language": "Kotlin",
+        "stars": 1,
+        "forks": 1,
+        "open_issues": 19,
+        "created_at": "2026-12-26T17:40:31Z",
+        "updated_at": "2026-12-26T18:05:00Z",
+        "pushed_at": "2026-12-27T02:54:49Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "GPL-3.0",
+          "name": "GNU General Public License v3.0",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "GPL-3.0",
+          "manifest_license": null,
+          "evidence_url": "https://github.com/saftman/realfit/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/realfit"
+        },
+        "contributors": {
+          "unique_contributors": 2,
+          "external_contributors": 1,
+          "bot_contributors": 1,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman",
+            "Song-d-s"
+          ],
+          "external_contributor_logins": [
+            "Song-d-s"
+          ],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 8,
+            "top_share": 0.875,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 7,
+                "share": 0.875
+              },
+              {
+                "login": "Song-d-s",
+                "contributions": 1,
+                "share": 0.125
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 2,
+          "external_merged_prs_total": 1,
+          "external_merged_prs_12mo": 1,
+          "unique_external_pr_authors_total": 1,
+          "unique_external_pr_authors_12mo": [
+            "Song-d-s"
+          ],
+          "external_merged_prs": [
+            {
+              "number": 18,
+              "title": "docs: explain level thresholds in CONTRIBUTING.md (#16)",
+              "author": "Song-d-s",
+              "merged_at": "2026-12-26T17:54:57Z",
+              "html_url": "https://github.com/saftman/realfit/pull/18"
+            }
+          ],
+          "external_merged_prs_12mo_list": [
+            {
+              "number": 18,
+              "title": "docs: explain level thresholds in CONTRIBUTING.md (#16)",
+              "author": "Song-d-s",
+              "merged_at": "2026-12-26T17:54:57Z",
+              "html_url": "https://github.com/saftman/realfit/pull/18"
+            }
+          ]
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 9,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/realfit/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 100,
+          "files": [
+            "code_of_conduct",
+            "code_of_conduct_file",
+            "contributing",
+            "license",
+            "pull_request_template",
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/realfit/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/realfit/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/realfit",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Frealfit",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [
+          {
+            "path": "app/build.gradle.kts",
+            "ecosystem": "android",
+            "registry": "Google Play / APK",
+            "name": null,
+            "declared_private": false,
+            "published_package": false,
+            "manifest_license": null,
+            "note": "Android application; no public package-registry download metric."
+          }
+        ],
+        "packages": [
+          {
+            "repo": "realfit",
+            "registry": "Google Play / APK",
+            "name": null,
+            "declared_private": false,
+            "status": "not_a_registry_package",
+            "monthly_downloads": null,
+            "total_downloads": null,
+            "note": "Android application; no public package-registry download metric.",
+            "registry_url": null,
+            "checked_at": "2026-12-27T15:51:51.445Z"
+          }
+        ],
+        "tree_paths_count": 55,
+        "license_path": "LICENSE",
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "saftman",
+        "full_name": "saftman/saftman",
+        "html_url": "https://github.com/saftman/saftman",
+        "description": "Selected projects and open-source contributions by realtm.",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-26T01:29:58Z",
+        "updated_at": "2026-12-26T01:29:59Z",
+        "pushed_at": "2026-12-27T02:54:46Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/saftman"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 6,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 6,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 6,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/saftman/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 28,
+          "files": [
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/saftman/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/saftman/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/saftman",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fsaftman",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 9,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "irl-toolkit",
+        "full_name": "saftman/irl-toolkit",
+        "html_url": "https://github.com/saftman/irl-toolkit",
+        "description": "Small offline tools for everyday text and link tasks (Python, zero dependencies)",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-25T20:11:56Z",
+        "updated_at": "2026-12-25T20:12:19Z",
+        "pushed_at": "2026-12-25T20:13:07Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": "MIT",
+          "evidence_url": "https://github.com/saftman/irl-toolkit/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/irl-toolkit"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 4,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 4,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 4,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/irl-toolkit/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 42,
+          "files": [
+            "license",
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/irl-toolkit/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/irl-toolkit/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/irl-toolkit",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Firl-toolkit",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [
+          {
+            "path": "pyproject.toml",
+            "ecosystem": "pypi",
+            "registry": "PyPI",
+            "name": "irl-toolkit",
+            "declared_private": false,
+            "manifest_license": "MIT"
+          }
+        ],
+        "packages": [
+          {
+            "repo": "irl-toolkit",
+            "registry": "PyPI",
+            "name": "irl-toolkit",
+            "declared_private": false,
+            "status": "not_published",
+            "monthly_downloads": null,
+            "total_downloads": null,
+            "note": "No PyPI project with this name was found; not published on PyPI.",
+            "registry_url": "https://pypi.org/project/irl-toolkit/",
+            "checked_at": "2026-12-27T15:51:51.445Z"
+          }
+        ],
+        "tree_paths_count": 12,
+        "license_path": "LICENSE",
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "mcrender",
+        "full_name": "saftman/mcrender",
+        "html_url": "https://github.com/saftman/mcrender",
+        "description": "Free & open-source Minecraft thumbnail maker and 3D skin renderer. Unlimited local renders, cinematic effects, custom poses and no subscriptions.",
+        "fork": false,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T12:35:23Z",
+        "updated_at": "2026-12-26T00:07:02Z",
+        "pushed_at": "2026-12-13T12:51:54Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "https://wappla.de",
+        "topics": [
+          "3d-renderer",
+          "content-creation",
+          "minecraft",
+          "minecraft-renderer",
+          "minecraft-skin",
+          "minecraft-thumbnail-maker",
+          "minecraft-tools",
+          "open-source",
+          "threejs",
+          "thumbnail-maker",
+          "thumbnail-maker-studio",
+          "typescript",
+          "windows",
+          "youtube-thumbnails",
+          "youtube-thumbnails-generator"
+        ],
+        "license": {
+          "spdx": "GPL-3.0-or-later",
+          "name": "GNU General Public License v3.0 or later",
+          "osi_approved": true,
+          "source": "package_manifest",
+          "github_api_spdx": "NOASSERTION",
+          "manifest_license": "GPL-3.0-or-later",
+          "evidence_url": "https://github.com/saftman/mcrender/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/mcrender"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 2,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 2,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 1,
+          "releases_12mo": 1,
+          "prereleases_total": 0,
+          "asset_downloads_total": 5,
+          "latest_release": {
+            "tag_name": "v0.2.1",
+            "name": "RealTM Render Studio v0.2.1",
+            "html_url": "https://github.com/saftman/mcrender/releases/tag/v0.2.1",
+            "published_at": "2026-12-13T12:39:51Z",
+            "prerelease": false,
+            "asset_count": 2,
+            "asset_downloads": 5
+          },
+          "releases": [
+            {
+              "tag_name": "v0.2.1",
+              "name": "RealTM Render Studio v0.2.1",
+              "html_url": "https://github.com/saftman/mcrender/releases/tag/v0.2.1",
+              "published_at": "2026-12-13T12:39:51Z",
+              "prerelease": false,
+              "asset_count": 2,
+              "asset_downloads": 5
+            }
+          ]
+        },
+        "commits_90d": {
+          "count": 2,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/mcrender/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 57,
+          "files": [
+            "contributing",
+            "license",
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/mcrender/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/mcrender/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/mcrender",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fmcrender",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [
+          {
+            "path": "launcher/Cargo.toml",
+            "ecosystem": "crates.io",
+            "registry": "crates.io",
+            "name": "realtm-launcher",
+            "declared_private": true,
+            "manifest_license": null
+          },
+          {
+            "path": "package.json",
+            "ecosystem": "npm",
+            "registry": "npm",
+            "name": "realtm-render-studio",
+            "declared_private": true,
+            "manifest_license": "GPL-3.0-or-later",
+            "manifest_repository_url": ""
+          }
+        ],
+        "packages": [
+          {
+            "repo": "mcrender",
+            "registry": "crates.io",
+            "name": "realtm-launcher",
+            "declared_private": true,
+            "status": "not_published_private",
+            "monthly_downloads": null,
+            "total_downloads": null,
+            "note": "Manifest declares the package private or publish=false; no public registry download metric.",
+            "registry_url": null,
+            "checked_at": "2026-12-27T15:51:51.445Z"
+          },
+          {
+            "repo": "mcrender",
+            "registry": "npm",
+            "name": "realtm-render-studio",
+            "declared_private": true,
+            "status": "not_published_private",
+            "monthly_downloads": null,
+            "total_downloads": null,
+            "note": "Manifest declares the package private or publish=false; no public registry download metric.",
+            "registry_url": null,
+            "checked_at": "2026-12-27T15:51:51.445Z"
+          }
+        ],
+        "tree_paths_count": 113,
+        "license_path": "LICENSE",
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "sc5_360",
+        "full_name": "saftman/sc5_360",
+        "html_url": "https://github.com/saftman/sc5_360",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2025-02-15T15:22:46Z",
+        "updated_at": "2025-02-15T15:23:43Z",
+        "pushed_at": "2025-02-15T15:23:40Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/sc5_360"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 1,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 1,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/sc5_360/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 0,
+          "files": [],
+          "source_url": "https://api.github.com/repos/saftman/sc5_360/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/sc5_360/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/sc5_360",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fsc5_360",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 1,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "transcriber-fakeyou",
+        "full_name": "saftman/transcriber-fakeyou",
+        "html_url": "https://github.com/saftman/transcriber-fakeyou",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-06-17T14:37:37Z",
+        "updated_at": "2023-09-03T04:37:39Z",
+        "pushed_at": "2023-10-25T01:32:44Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": null,
+          "evidence_url": "https://github.com/saftman/transcriber-fakeyou/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/transcriber-fakeyou"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 29,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 29,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/transcriber-fakeyou/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 28,
+          "files": [
+            "license",
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/transcriber-fakeyou/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/transcriber-fakeyou/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/transcriber-fakeyou",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Ftranscriber-fakeyou",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 6,
+        "license_path": "LICENSE",
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "projecta",
+        "full_name": "saftman/projecta",
+        "html_url": "https://github.com/saftman/projecta",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-09-11T18:07:19Z",
+        "updated_at": "2023-09-11T18:09:46Z",
+        "pushed_at": "2023-09-11T18:11:47Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": "MIT",
+          "name": "MIT License",
+          "osi_approved": true,
+          "source": "github_license_api",
+          "github_api_spdx": "MIT",
+          "manifest_license": "MIT",
+          "evidence_url": "https://github.com/saftman/projecta/blob/main/LICENSE",
+          "api_url": "https://api.github.com/repos/saftman/projecta"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 3,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 3,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/projecta/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 28,
+          "files": [
+            "license",
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/projecta/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/projecta/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/projecta",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fprojecta",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [
+          {
+            "path": "pyproject.toml",
+            "ecosystem": "pypi",
+            "registry": "PyPI",
+            "name": "rvc-beta",
+            "declared_private": false,
+            "manifest_license": "MIT"
+          }
+        ],
+        "packages": [
+          {
+            "repo": "projecta",
+            "registry": "PyPI",
+            "name": "rvc-beta",
+            "declared_private": false,
+            "status": "not_published",
+            "monthly_downloads": null,
+            "total_downloads": null,
+            "note": "No PyPI project with this name was found; not published on PyPI.",
+            "registry_url": "https://pypi.org/project/rvc-beta/",
+            "checked_at": "2026-12-27T15:51:51.445Z"
+          }
+        ],
+        "tree_paths_count": 147,
+        "license_path": "LICENSE",
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "mc-server-logger-dc",
+        "full_name": "saftman/mc-server-logger-dc",
+        "html_url": "https://github.com/saftman/mc-server-logger-dc",
+        "description": "here you can log join / leave and some infos of your server on discord",
+        "fork": false,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-06-29T21:19:32Z",
+        "updated_at": "2023-06-29T21:20:15Z",
+        "pushed_at": "2023-06-30T16:26:08Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/mc-server-logger-dc"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 6,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 6,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/mc-server-logger-dc/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 28,
+          "files": [
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/mc-server-logger-dc/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/mc-server-logger-dc/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/mc-server-logger-dc",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fmc-server-logger-dc",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 3,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "realtm",
+        "full_name": "saftman/realtm",
+        "html_url": "https://github.com/saftman/realtm",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2023-06-20T07:21:35Z",
+        "updated_at": "2023-06-20T07:21:35Z",
+        "pushed_at": "2023-06-20T07:24:17Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/realtm"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 2,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 2,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/realtm/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 14,
+          "files": [
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/realtm/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/realtm/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/realtm",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Frealtm",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 1,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "streams",
+        "full_name": "saftman/streams",
+        "html_url": "https://github.com/saftman/streams",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": "Batchfile",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-11-20T05:06:55Z",
+        "updated_at": "2021-11-20T05:11:26Z",
+        "pushed_at": "2021-11-20T05:11:24Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/streams"
+        },
+        "contributors": {
+          "unique_contributors": 1,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [
+            "saftman"
+          ],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": 1,
+            "total_contributions": 3,
+            "top_share": 1,
+            "authors": [
+              {
+                "login": "saftman",
+                "contributions": 3,
+                "share": 1
+              }
+            ]
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/streams/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 14,
+          "files": [
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/streams/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/streams/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/streams",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fstreams",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 6,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "ytstreams",
+        "full_name": "saftman/ytstreams",
+        "html_url": "https://github.com/saftman/ytstreams",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-11-20T05:06:41Z",
+        "updated_at": "2021-11-20T05:06:41Z",
+        "pushed_at": "2021-11-20T05:06:42Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/ytstreams"
+        },
+        "contributors": {
+          "unique_contributors": 0,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": null,
+            "total_contributions": 0,
+            "top_share": null,
+            "authors": []
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/ytstreams/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 0,
+          "files": [],
+          "source_url": "https://api.github.com/repos/saftman/ytstreams/community/profile"
+        },
+        "dependents": {
+          "repositories": null,
+          "packages": null,
+          "status": "unavailable",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/ytstreams/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/ytstreams",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Fytstreams",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 0,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "fake-discord-nitro",
+        "full_name": "saftman/fake-discord-nitro",
+        "html_url": "https://github.com/saftman/fake-discord-nitro",
+        "description": "A discord nitro fake thingy",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 2,
+        "open_issues": 0,
+        "created_at": "2021-12-08T06:02:28Z",
+        "updated_at": "2022-05-04T00:02:14Z",
+        "pushed_at": "2021-11-08T02:29:28Z",
+        "default_branch": "main",
+        "has_issues": false,
+        "has_discussions": false,
+        "homepage": "https://its-pablo.github.io/discorl-app/",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/fake-discord-nitro"
+        },
+        "contributors": {
+          "unique_contributors": 0,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 1,
+          "contributor_logins": [],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": null,
+            "total_contributions": 0,
+            "top_share": null,
+            "authors": []
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/fake-discord-nitro/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 28,
+          "files": [
+            "readme"
+          ],
+          "source_url": "https://api.github.com/repos/saftman/fake-discord-nitro/community/profile"
+        },
+        "dependents": {
+          "repositories": 0,
+          "packages": 0,
+          "status": "parsed",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/fake-discord-nitro/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/fake-discord-nitro",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2Ffake-discord-nitro",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 5,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      },
+      {
+        "name": "DiscordBot",
+        "full_name": "saftman/DiscordBot",
+        "html_url": "https://github.com/saftman/DiscordBot",
+        "description": "",
+        "fork": false,
+        "archived": false,
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "created_at": "2021-04-14T08:16:04Z",
+        "updated_at": "2021-04-14T08:16:04Z",
+        "pushed_at": "2021-04-14T08:16:05Z",
+        "default_branch": "main",
+        "has_issues": true,
+        "has_discussions": false,
+        "homepage": "",
+        "topics": [],
+        "license": {
+          "spdx": null,
+          "name": null,
+          "osi_approved": false,
+          "source": null,
+          "github_api_spdx": null,
+          "manifest_license": null,
+          "evidence_url": null,
+          "api_url": "https://api.github.com/repos/saftman/DiscordBot"
+        },
+        "contributors": {
+          "unique_contributors": 0,
+          "external_contributors": 0,
+          "bot_contributors": 0,
+          "anonymous_contributors": 0,
+          "contributor_logins": [],
+          "external_contributor_logins": [],
+          "bus_factor_50": {
+            "bus_factor": null,
+            "total_contributions": 0,
+            "top_share": null,
+            "authors": []
+          }
+        },
+        "pulls": {
+          "merged_prs_total": 0,
+          "external_merged_prs_total": 0,
+          "external_merged_prs_12mo": 0,
+          "unique_external_pr_authors_total": 0,
+          "unique_external_pr_authors_12mo": [],
+          "external_merged_prs": [],
+          "external_merged_prs_12mo_list": []
+        },
+        "releases": {
+          "releases_total": 0,
+          "releases_12mo": 0,
+          "prereleases_total": 0,
+          "asset_downloads_total": 0,
+          "latest_release": null,
+          "releases": []
+        },
+        "commits_90d": {
+          "count": 0,
+          "capped": false,
+          "source_url": "https://api.github.com/repos/saftman/DiscordBot/commits?since=2026-09-28T15%3A51%3A51.445Z&per_page=1"
+        },
+        "community": {
+          "health_percentage": 0,
+          "files": [],
+          "source_url": "https://api.github.com/repos/saftman/DiscordBot/community/profile"
+        },
+        "dependents": {
+          "repositories": null,
+          "packages": null,
+          "status": "unavailable",
+          "approximate": true,
+          "source_url": "https://github.com/saftman/DiscordBot/network/dependents",
+          "note": "Counts parsed from the public GitHub Dependency Graph page; GitHub states they are approximate."
+        },
+        "openssf_scorecard": {
+          "status": "no_published_result",
+          "score": null,
+          "url": "https://api.securityscorecards.dev/projects/github.com/saftman/DiscordBot",
+          "note": "Official Scorecard API returned HTTP 404 (no published result found at collection time)."
+        },
+        "deps_dev": {
+          "status": "not_indexed",
+          "url": "https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2FDiscordBot",
+          "note": "deps.dev project API returned HTTP 404 (project not indexed at collection time)."
+        },
+        "package_candidates": [],
+        "packages": [],
+        "tree_paths_count": 0,
+        "license_path": null,
+        "criticality": {
+          "status": "not_listed",
+          "score": null,
+          "source_url": "https://github.com/ossf/criticality_score/tree/main/data"
+        }
+      }
+    ]
+  },
+  "packages": [
+    {
+      "repo": "streamkit",
+      "registry": "PyPI",
+      "name": "streamkit",
+      "declared_private": false,
+      "status": "name_collision",
+      "monthly_downloads": null,
+      "total_downloads": null,
+      "note": "A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads.",
+      "registry_url": "https://pypi.org/project/streamkit/",
+      "checked_at": "2026-12-27T15:51:51.445Z",
+      "ownership_check": {
+        "expected_url_fragment": "github.com/saftman/streamkit",
+        "linked_urls_checked": 2
+      }
+    },
+    {
+      "repo": "realfit",
+      "registry": "Google Play / APK",
+      "name": null,
+      "declared_private": false,
+      "status": "not_a_registry_package",
+      "monthly_downloads": null,
+      "total_downloads": null,
+      "note": "Android application; no public package-registry download metric.",
+      "registry_url": null,
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "repo": "irl-toolkit",
+      "registry": "PyPI",
+      "name": "irl-toolkit",
+      "declared_private": false,
+      "status": "not_published",
+      "monthly_downloads": null,
+      "total_downloads": null,
+      "note": "No PyPI project with this name was found; not published on PyPI.",
+      "registry_url": "https://pypi.org/project/irl-toolkit/",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "repo": "mcrender",
+      "registry": "crates.io",
+      "name": "realtm-launcher",
+      "declared_private": true,
+      "status": "not_published_private",
+      "monthly_downloads": null,
+      "total_downloads": null,
+      "note": "Manifest declares the package private or publish=false; no public registry download metric.",
+      "registry_url": null,
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "repo": "mcrender",
+      "registry": "npm",
+      "name": "realtm-render-studio",
+      "declared_private": true,
+      "status": "not_published_private",
+      "monthly_downloads": null,
+      "total_downloads": null,
+      "note": "Manifest declares the package private or publish=false; no public registry download metric.",
+      "registry_url": null,
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    },
+    {
+      "repo": "projecta",
+      "registry": "PyPI",
+      "name": "rvc-beta",
+      "declared_private": false,
+      "status": "not_published",
+      "monthly_downloads": null,
+      "total_downloads": null,
+      "note": "No PyPI project with this name was found; not published on PyPI.",
+      "registry_url": "https://pypi.org/project/rvc-beta/",
+      "checked_at": "2026-12-27T15:51:51.445Z"
+    }
+  ],
+  "external_contributions": {
+    "query_all": "is:pr is:merged author:saftman",
+    "query_external": "is:pr is:merged author:saftman -user:saftman",
+    "query_external_12mo": "is:pr is:merged author:saftman -user:saftman merged:>=2025-12-27",
+    "authored_merged_prs_total": 61,
+    "authored_merged_prs_incomplete": false,
+    "authored_merged_external_prs_total": 13,
+    "authored_merged_external_prs_incomplete": false,
+    "authored_merged_external_prs_12mo": 13,
+    "authored_merged_external_prs_12mo_incomplete": false,
+    "authored_merged_external_prs": [
+      {
+        "repo": "ordo",
+        "number": 89,
+        "title": "fix(cli): warn when a program is disguised as a document (nota.pdf.exe)",
+        "html_url": "https://github.com/Gabrielbprado/ordo/pull/89",
+        "merged_at": "2026-12-27T15:05:54Z",
+        "created_at": "2026-12-25T21:22:54Z"
+      },
+      {
+        "repo": "sql-rewrite-scorecard",
+        "number": 60,
+        "title": "fix(rules): accept top-level WHERE col IS NOT NULL filters (#36)",
+        "html_url": "https://github.com/zuhalsicim/sql-rewrite-scorecard/pull/60",
+        "merged_at": "2026-12-27T13:00:39Z",
+        "created_at": "2026-12-25T20:31:03Z"
+      },
+      {
+        "repo": "OSSDrop",
+        "number": 269,
+        "title": "Add StreamKit to Creator / Media",
+        "html_url": "https://github.com/OSSDrop/OSSDrop/pull/269",
+        "merged_at": "2026-12-27T07:33:47Z",
+        "created_at": "2026-12-27T05:22:21Z"
+      },
+      {
+        "repo": "Deixis",
+        "number": 127,
+        "title": "fix(mines): ignore player flags in hint solver",
+        "html_url": "https://github.com/EschatiaLabs/Deixis/pull/127",
+        "merged_at": "2026-12-27T05:23:38Z",
+        "created_at": "2026-12-27T05:01:03Z"
+      },
+      {
+        "repo": "ultramod",
+        "number": 111,
+        "title": "fix(secrets): list allowed paths when the guard is off",
+        "html_url": "https://github.com/mertkayacs/ultramod/pull/111",
+        "merged_at": "2026-12-27T05:07:42Z",
+        "created_at": "2026-12-27T05:04:34Z"
+      },
+      {
+        "repo": "retrocam",
+        "number": 3,
+        "title": "fix: release the previous video URL when returning to the file picker",
+        "html_url": "https://github.com/quangshuynh/retrocam/pull/3",
+        "merged_at": "2026-12-26T11:40:48Z",
+        "created_at": "2026-12-25T21:28:10Z"
+      },
+      {
+        "repo": "occupancy-engine",
+        "number": 3,
+        "title": "Test late arrivals correcting a historical occupancy peak",
+        "html_url": "https://github.com/takumi-dev/occupancy-engine/pull/3",
+        "merged_at": "2026-12-26T06:46:28Z",
+        "created_at": "2026-12-26T01:30:16Z"
+      },
+      {
+        "repo": "SELLABLE",
+        "number": 293,
+        "title": "Deduplicate repeated --category and --forbid in mission new",
+        "html_url": "https://github.com/HarshDubey23/SELLABLE/pull/293",
+        "merged_at": "2026-12-26T04:53:50Z",
+        "created_at": "2026-12-25T20:05:49Z"
+      },
+      {
+        "repo": "entry-exit-fixtures",
+        "number": 3,
+        "title": "Test delayed entry on either side of the exit",
+        "html_url": "https://github.com/takumi-dev/entry-exit-fixtures/pull/3",
+        "merged_at": "2026-12-26T04:25:34Z",
+        "created_at": "2026-12-26T01:30:06Z"
+      },
+      {
+        "repo": "AutonomousVehicleControlBeginnersGuide",
+        "number": 685,
+        "title": "docs: clarify LineArcCourse docstrings",
+        "html_url": "https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/685",
+        "merged_at": "2026-12-26T03:19:31Z",
+        "created_at": "2026-12-26T01:23:52Z"
+      },
+      {
+        "repo": "branchweft",
+        "number": 82,
+        "title": "test: cover SHA-256 repository history",
+        "html_url": "https://github.com/metraflaxtech-png/branchweft/pull/82",
+        "merged_at": "2026-12-26T02:41:13Z",
+        "created_at": "2026-12-26T01:36:40Z"
+      },
+      {
+        "repo": "module-script-html",
+        "number": 68,
+        "title": "Document cross-origin modules and import maps",
+        "html_url": "https://github.com/jeeem/module-script-html/pull/68",
+        "merged_at": "2026-12-26T02:10:10Z",
+        "created_at": "2026-12-26T01:23:05Z"
+      },
+      {
+        "repo": "Musical-Match-Saga",
+        "number": 702,
+        "title": "fix(achievements): unlock First Match for any match, including Zen mode",
+        "html_url": "https://github.com/hannahro15/Musical-Match-Saga/pull/702",
+        "merged_at": "2026-12-25T21:45:58Z",
+        "created_at": "2026-12-25T21:25:26Z"
+      }
+    ],
+    "authored_merged_external_prs_complete": true
+  },
+  "activity": {
+    "source_url": "https://api.github.com/users/saftman/events/public",
+    "feed_cap_note": "GitHub public Events API returns at most 300 events over 90 days; presence is verified, full history is not.",
+    "events_retrieved": 300,
+    "public_events_90d": 300,
+    "qualifying_public_events_90d": 89,
+    "qualifying_event_types": [
+      "PushEvent",
+      "PullRequestEvent",
+      "PullRequestReviewEvent",
+      "ReleaseEvent"
+    ],
+    "event_type_counts_90d": {
+      "PullRequestEvent": 64,
+      "IssuesEvent": 142,
+      "IssueCommentEvent": 49,
+      "PullRequestReviewEvent": 12,
+      "ForkEvent": 13,
+      "PushEvent": 13,
+      "CreateEvent": 5,
+      "DeleteEvent": 2
+    },
+    "recent_qualifying_events": [
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:48:29Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:45:07Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:43:22Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:43:18Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:20:12Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:18:57Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:18:44Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:14:00Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:12:38Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T15:09:14Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "Gabrielbprado/ordo",
+        "created_at": "2026-12-27T15:05:54Z"
+      },
+      {
+        "type": "PullRequestEvent",
+        "repo": "saftman/streamkit",
+        "created_at": "2026-12-27T14:57:55Z"
+      }
+    ],
+    "latest_public_event_at": "2026-12-27T15:48:29Z"
+  },
+  "datasets": {
+    "criticality": {
+      "status": "not_listed",
+      "snapshot": "20250725_all.json.gz",
+      "urls_snapshot": "20260510_github_urls.csv.gz",
+      "checked_at": "2026-12-27T15:51:51.445Z",
+      "dataset_commit": "0e76c6a99d865dddcbd89dff4117f0a54b1abfb8",
+      "dataset_commit_date": "2026-08-27T01:38:23Z",
+      "matches": [],
+      "urls_matches": [],
+      "dataset_urls": [
+        "https://raw.githubusercontent.com/ossf/criticality_score/main/data/20250725_all.json.gz",
+        "https://raw.githubusercontent.com/ossf/criticality_score/main/data/20260510_github_urls.csv.gz"
+      ],
+      "note": "No maintained saftman repository appears in this official OpenSSF Criticality dataset snapshot. Absence is recorded as not listed, not as a score of 0.",
+      "matches_for_maintained": [],
+      "reused": true
+    },
+    "scorecard_summary": "No published official Scorecard result was found for any of the 15 maintained repositories; each official API lookup returned HTTP 404 at collection time",
+    "depsdev_summary": "None of the 15 maintained repositories was indexed on deps.dev; each official API lookup returned HTTP 404 at collection time",
+    "libraries_io": {
+      "status": "unavailable",
+      "note": "LIBRARIES_IO_API_KEY is not configured; no Libraries.io data was collected or estimated.",
+      "docs_url": "https://libraries.io/api",
+      "projects": []
+    }
+  },
+  "errors": []
+}

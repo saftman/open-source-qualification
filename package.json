@@ -1,0 +1,14 @@
+{
+  "name": "saftman-open-source-qualification",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated, evidence-based open-source contribution and Claude for Open Source qualification dashboard for saftman.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "test": "node --test"
+  }
+}
