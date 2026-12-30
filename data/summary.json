@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:38:13.728Z",
+  "generated_at": "2026-12-30T12:54:43.397Z",
   "account": {
     "login": "saftman",
     "created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2126,
+    "account_age_days": 2127,
     "account_age_years": 5.82,
     "public_repositories": 55
   },
@@ -13,7 +13,7 @@
     "program_url": "https://claude.com/contact-sales/claude-for-oss",
     "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
     "application_url": "https://claude.com/open-source-max",
-    "rules_checked_at": "2026-12-29T13:38:13.728Z"
+    "rules_checked_at": "2026-12-30T12:54:43.397Z"
   },
   "totals": {
     "public_repositories": 55,
@@ -21,15 +21,15 @@
     "fork_repositories": 40,
     "archived_public_repositories": 0,
     "stars_total": 6,
-    "forks_total": 19,
+    "forks_total": 20,
     "osi_source_repositories": 7,
-    "unique_contributors": 13,
-    "external_contributors": 12,
-    "external_merged_prs_total": 32,
-    "external_merged_prs_12mo": 32,
-    "external_merged_prs_authored_total": 23,
-    "external_merged_prs_authored_12mo": 23,
-    "max_external_contributors_12mo": 11,
+    "unique_contributors": 14,
+    "external_contributors": 13,
+    "external_merged_prs_total": 34,
+    "external_merged_prs_12mo": 34,
+    "external_merged_prs_authored_total": 24,
+    "external_merged_prs_authored_12mo": 24,
+    "max_external_contributors_12mo": 12,
     "max_external_contributors_repo": "streamkit",
     "dependent_repositories": 17,
     "dependent_packages": 1,
@@ -38,12 +38,12 @@
     "monthly_downloads_verified": 0,
     "package_check_failed_count": 0,
     "releases_total": 5,
-    "release_asset_downloads_total": 86,
-    "commits_90d_total": 179,
+    "release_asset_downloads_total": 109,
+    "commits_90d_total": 200,
     "public_events_90d": 300,
-    "qualifying_public_events_90d": 89,
+    "qualifying_public_events_90d": 88,
     "account_created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2126,
+    "account_age_days": 2127,
     "account_age_years": 5.82,
     "account_older_than_two_years": true
   },
@@ -93,9 +93,9 @@
         "id": "external_prs",
         "title": "Maintainer: merged pull requests in external repositories",
         "threshold": "100 or more authored pull requests merged into public repositories you do not own in the last 12 months",
-        "observed": "23 merged external pull requests in the last 12 months",
+        "observed": "24 merged external pull requests in the last 12 months",
         "observed_value": {
-          "merged_external_pull_requests_12mo": 23
+          "merged_external_pull_requests_12mo": 24
         },
         "status": "not_met",
         "sources": [
@@ -106,9 +106,9 @@
         "id": "community",
         "title": "Maintainer: external contributors on one repository",
         "threshold": "20 or more unique external contributors with merged pull requests in one repository in the last 12 months",
-        "observed": "Largest maintained repository: 11 unique external contributors with merged PRs in 12 months",
+        "observed": "Largest maintained repository: 12 unique external contributors with merged PRs in 12 months",
         "observed_value": {
-          "max_external_contributors_12mo": 11
+          "max_external_contributors_12mo": 12
         },
         "status": "not_met",
         "sources": [
@@ -167,7 +167,7 @@
       {
         "id": "public_activity_90d",
         "title": "Public open-source activity in the last 90 days",
-        "observed": "89 qualifying public event(s) in the last 90 days",
+        "observed": "88 qualifying public event(s) in the last 90 days",
         "status": "met",
         "sources": [
           "events"
