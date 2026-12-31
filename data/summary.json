@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:54:43.397Z",
+  "generated_at": "2026-12-31T13:12:58.161Z",
   "account": {
     "login": "saftman",
     "created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2127,
-    "account_age_years": 5.82,
+    "account_age_days": 2128,
+    "account_age_years": 5.83,
     "public_repositories": 55
   },
   "program": {
@@ -13,7 +13,7 @@
     "program_url": "https://claude.com/contact-sales/claude-for-oss",
     "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
     "application_url": "https://claude.com/open-source-max",
-    "rules_checked_at": "2026-12-30T12:54:43.397Z"
+    "rules_checked_at": "2026-12-31T13:12:58.161Z"
   },
   "totals": {
     "public_repositories": 55,
@@ -38,13 +38,13 @@
     "monthly_downloads_verified": 0,
     "package_check_failed_count": 0,
     "releases_total": 5,
-    "release_asset_downloads_total": 109,
-    "commits_90d_total": 200,
+    "release_asset_downloads_total": 110,
+    "commits_90d_total": 203,
     "public_events_90d": 300,
     "qualifying_public_events_90d": 88,
     "account_created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2127,
-    "account_age_years": 5.82,
+    "account_age_days": 2128,
+    "account_age_years": 5.83,
     "account_older_than_two_years": true
   },
   "qualification": {
@@ -157,7 +157,7 @@
       {
         "id": "github_account_age",
         "title": "GitHub account in good standing and at least two years old",
-        "observed": "Account created 2021-03-04T11:30:29Z (5.82 years); good standing requires manual verification",
+        "observed": "Account created 2021-03-04T11:30:29Z (5.83 years); good standing requires manual verification",
         "status": "met_age_only",
         "sources": [
           "account"
