@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:12:58.161Z",
+  "generated_at": "2027-01-01T13:45:17.893Z",
   "account": {
     "login": "saftman",
     "created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2128,
+    "account_age_days": 2129,
     "account_age_years": 5.83,
     "public_repositories": 55
   },
@@ -13,7 +13,7 @@
     "program_url": "https://claude.com/contact-sales/claude-for-oss",
     "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
     "application_url": "https://claude.com/open-source-max",
-    "rules_checked_at": "2026-12-31T13:12:58.161Z"
+    "rules_checked_at": "2027-01-01T13:45:17.893Z"
   },
   "totals": {
     "public_repositories": 55,
@@ -39,11 +39,11 @@
     "package_check_failed_count": 0,
     "releases_total": 5,
     "release_asset_downloads_total": 110,
-    "commits_90d_total": 203,
+    "commits_90d_total": 207,
     "public_events_90d": 300,
-    "qualifying_public_events_90d": 88,
+    "qualifying_public_events_90d": 85,
     "account_created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2128,
+    "account_age_days": 2129,
     "account_age_years": 5.83,
     "account_older_than_two_years": true
   },
@@ -167,7 +167,7 @@
       {
         "id": "public_activity_90d",
         "title": "Public open-source activity in the last 90 days",
-        "observed": "88 qualifying public event(s) in the last 90 days",
+        "observed": "85 qualifying public event(s) in the last 90 days",
         "status": "met",
         "sources": [
           "events"
