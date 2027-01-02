@@ -4,7 +4,7 @@ Automated, evidence-based snapshot for **[saftman](https://github.com/saftman)**
 
 [![Refresh qualification data](https://github.com/saftman/open-source-qualification/actions/workflows/update.yml/badge.svg)](https://github.com/saftman/open-source-qualification/actions/workflows/update.yml)
 
-> **Generated:** 2027-01-01T13:45:17.893Z · [Detailed report](report.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
+> **Generated:** 2027-01-02T12:21:09.100Z · [Detailed report](report.md) · [Methodology](methodology.md) · [Raw snapshot](data/account.json)
 
 [![maintainer routes verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fqualification.json)](#claude-for-open-source-checks) [![OSI-licensed projects](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fosi-projects.json)](#maintained-projects) [![GitHub account age](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Faccount-age.json)](#general-requirements) [![external merged PRs in 12 months](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fexternal-merged-prs-12mo.json)](#claude-for-open-source-checks) [![external contributors](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fexternal-contributors.json)](#maintained-projects) [![GitHub dependents](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fdependents.json)](#additional-metrics) [![verified monthly downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsaftman%2Fopen-source-qualification%2Fmain%2Fdata%2Fshields%2Fdownloads.json)](#package-registry-checks)
 
@@ -14,11 +14,11 @@ No numeric threshold route is verified by public data. The program is discretion
 
 **No automatic route is a guarantee.** Anthropic reviews applications in context and in its sole discretion. The discretionary Ecosystem Impact Track and manual general requirements are listed below.
 
-**Public snapshot:** 55 public repositories (15 source · 40 forks) · 6 stars · 14 unique contributors · 13 external contributors · 34 external merged PRs in source repositories (all time) · 24 merged PRs authored in external repositories (12 months) · 17 dependent repos / 1 dependent package(s) · 0 verified monthly downloads.
+**Public snapshot:** 56 public repositories (15 source · 41 forks) · 6 stars · 14 unique contributors · 13 external contributors · 35 external merged PRs in source repositories (all time) · 24 merged PRs authored in external repositories (12 months) · 17 dependent repos / 1 dependent package(s) · 0 verified monthly downloads.
 
 ## Claude for Open Source checks
 
-Official rules checked: **2027-01-01** · [Program page](https://claude.com/contact-sales/claude-for-oss) · [Terms](https://www.anthropic.com/claude-for-oss-terms) · Application form: [https://claude.com/open-source-max](https://claude.com/open-source-max).
+Official rules checked: **2027-01-02** · [Program page](https://claude.com/contact-sales/claude-for-oss) · [Terms](https://www.anthropic.com/claude-for-oss-terms) · Application form: [https://claude.com/open-source-max](https://claude.com/open-source-max).
 
 ### Track criteria (at least one)
 
@@ -27,7 +27,7 @@ Official rules checked: **2027-01-01** · [Program page](https://claude.com/cont
 | Maintainer: dependent projects or packages | 500 dependent repositories OR 100 dependent packages | 17 dependent repositories; 1 dependent package | ❌ Not met | [source](https://github.com/saftman/streamkit/network/dependents) |
 | Maintainer: package downloads | 200,000 or more combined monthly downloads across public package registries | 0 verified monthly downloads from owned published packages | ❌ Not met | [source](https://github.com/saftman/open-source-qualification/blob/main/report.md#6-package-registry-checks-and-downloads), [source](https://github.com/saftman/open-source-qualification/blob/main/methodology.md#package-publishing-and-monthly-downloads) |
 | Maintainer: recognized foundation or language project | Listed committer or maintainer on a recognized foundation or language project | No public-API verification; requires manual evidence | ❓ Not verified | [source](https://www.anthropic.com/claude-for-oss-terms) |
-| Maintainer: merged pull requests in external repositories | 100 or more authored pull requests merged into public repositories you do not own in the last 12 months | 24 merged external pull requests in the last 12 months | ❌ Not met | [source](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asaftman%20-user%3Asaftman%20merged%3A%3E%3D2026-01-01&type=pullrequests) |
+| Maintainer: merged pull requests in external repositories | 100 or more authored pull requests merged into public repositories you do not own in the last 12 months | 24 merged external pull requests in the last 12 months | ❌ Not met | [source](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asaftman%20-user%3Asaftman%20merged%3A%3E%3D2026-01-02&type=pullrequests) |
 | Maintainer: external contributors on one repository | 20 or more unique external contributors with merged pull requests in one repository in the last 12 months | Largest maintained repository: 12 unique external contributors with merged PRs in 12 months | ❌ Not met | [source](https://github.com/saftman/open-source-qualification/blob/main/report.md#3-maintained-source-repositories) |
 | Maintainer: OpenSSF criticality score | OpenSSF criticality score of 0.4 or higher for a maintained repository | No maintained repository appears in the official OpenSSF Criticality dataset snapshot | ❓ Not verified | [source](https://github.com/ossf/criticality_score/tree/main/data) |
 | Ecosystem Impact Track (discretionary) | No numeric threshold; explain the project’s ecosystem significance in the application | Requires a written explanation and discretionary review | 📝 Manual / discretionary | [source](https://www.anthropic.com/claude-for-oss-terms), [source](https://claude.com/contact-sales/claude-for-oss) |
@@ -38,7 +38,7 @@ Official rules checked: **2027-01-01** · [Program page](https://claude.com/cont
 | --- | --- | --- | --- |
 | Natural person, age of majority, legal residence, not subject to restrictions | Cannot be verified from public APIs; manual attestation required | ❓ Not verified | [source](https://www.anthropic.com/claude-for-oss-terms) |
 | GitHub account in good standing and at least two years old | Account created 2021-03-04T11:30:29Z (5.83 years); good standing requires manual verification | ✅ Age met; good standing manual | [source](https://api.github.com/users/saftman) |
-| Public open-source activity in the last 90 days | 85 qualifying public event(s) in the last 90 days | ✅ Met | [source](https://api.github.com/users/saftman/events/public) |
+| Public open-source activity in the last 90 days | 203 qualifying public event(s) in the last 90 days | ✅ Met | [source](https://api.github.com/users/saftman/events/public) |
 | Maintain or contribute to a project with an OSI-approved license | 7 maintained source repositories with a verified OSI-approved license | ✅ Met | [source](https://github.com/saftman/open-source-qualification/blob/main/report.md#3-maintained-source-repositories) |
 | Not an Anthropic employee, contractor, agent or immediate household member | Cannot be verified from public APIs; manual attestation required | ❓ Not verified | [source](https://www.anthropic.com/claude-for-oss-terms) |
 
@@ -50,10 +50,10 @@ Source repositories (non-forks). Forks are listed in the [full report](report.md
 
 | Repository | Stars | Unique contributors | External contributors | External merged PRs (12 mo) | Releases | License | Community health | Scorecard | Criticality |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
-| [streamkit](https://github.com/saftman/streamkit) | 3 | 13 | 12 | 32 | 4 | MIT (OSI) | 100% | — | — |
-| [realfit](https://github.com/saftman/realfit) | 1 | 3 | 2 | 2 | 0 | GPL-3.0 (OSI) | 100% | — | — |
+| [streamkit](https://github.com/saftman/streamkit) | 3 | 13 | 12 | 33 | 4 | MIT (OSI) | 100% | — | — |
 | [saftman](https://github.com/saftman/saftman) | 0 | 1 | 0 | 0 | 0 | — | 28% | — | — |
 | [open-source-qualification](https://github.com/saftman/open-source-qualification) | 0 | 1 | 0 | 0 | 0 | MIT (OSI) | 42% | — | — |
+| [realfit](https://github.com/saftman/realfit) | 1 | 3 | 2 | 2 | 0 | GPL-3.0 (OSI) | 100% | — | — |
 | [irl-toolkit](https://github.com/saftman/irl-toolkit) | 0 | 1 | 0 | 0 | 0 | MIT (OSI) | 42% | — | — |
 | [mcrender](https://github.com/saftman/mcrender) | 1 | 1 | 0 | 0 | 1 | GPL-3.0-or-later (OSI) | 57% | — | — |
 | [sc5_360](https://github.com/saftman/sc5_360) | 0 | 1 | 0 | 0 | 0 | — | 0% | — | — |
@@ -67,7 +67,7 @@ Source repositories (non-forks). Forks are listed in the [full report](report.md
 | [DiscordBot](https://github.com/saftman/DiscordBot) | 0 | 0 | 0 | 0 | 0 | — | 0% | — | — |
 
 - Releases across maintained projects: **5** (110 release-asset downloads, context only)
-- Recent default-branch commits (90 days): **207**
+- Recent default-branch commits (90 days): **212**
 - Largest external-contributor base in one repo (12 months): **12** in [streamkit](https://github.com/saftman/streamkit)
 - External contributors in source repositories: **13**; unique contributors: **14**
 
@@ -78,8 +78,8 @@ Candidate packages come from repository manifests. A package is counted only if 
 | Repository | Registry | Package | Status | Monthly downloads | Note |
 | --- | --- | --- | --- | ---: | --- |
 | streamkit | PyPI | `streamkit` | name_collision | — | A same-name PyPI project exists, but its metadata does not link to the matching saftman repository. Excluded from downloads. |
-| realfit | Google Play / APK | `—` | not_a_registry_package | — | Android application; no public package-registry download metric. |
 | open-source-qualification | npm | `saftman-open-source-qualification` | not_published_private | — | Manifest declares the package private or publish=false; no public registry download metric. |
+| realfit | Google Play / APK | `—` | not_a_registry_package | — | Android application; no public package-registry download metric. |
 | irl-toolkit | PyPI | `irl-toolkit` | not_published | — | No PyPI project with this name was found; not published on PyPI. |
 | mcrender | crates.io | `realtm-launcher` | not_published_private | — | Manifest declares the package private or publish=false; no public registry download metric. |
 | mcrender | npm | `realtm-render-studio` | not_published_private | — | Manifest declares the package private or publish=false; no public registry download metric. |
@@ -89,12 +89,12 @@ Candidate packages come from repository manifests. A package is counted only if 
 
 ## Additional metrics
 
-- **OpenSSF Criticality Score:** no maintained repository appears in the official snapshot `20250725_all.json.gz` · [Dataset archive](https://github.com/ossf/criticality_score/tree/main/data) · checked 2027-01-01. An absent entry is not a score of 0.
+- **OpenSSF Criticality Score:** no maintained repository appears in the official snapshot `20250725_all.json.gz` · [Dataset archive](https://github.com/ossf/criticality_score/tree/main/data) · checked 2027-01-02. An absent entry is not a score of 0.
 - **OpenSSF Scorecard:** No published official Scorecard result was found for any of the 15 maintained repositories; each official API lookup returned HTTP 404 at collection time. Official API: `https://api.securityscorecards.dev/projects/github.com/saftman/{repo}`.
 - **deps.dev:** None of the 15 maintained repositories was indexed on deps.dev; each official API lookup returned HTTP 404 at collection time. Official API: `https://api.deps.dev/v3alpha/projects/github.com%2Fsaftman%2F{repo}`.
 - **Libraries.io:** unavailable because no API key is configured; no data was scraped or estimated.
 - **CHAOSS-style derived indicators:** bus factor at 50%, 90-day commits, release counts and GitHub community health. These are derived formulas documented in [methodology.md](methodology.md), not an official CHAOSS score.
-- **GitHub contributions:** 88 merged PRs authored on GitHub in total; 24 merged into repositories not owned by `saftman` in the last 12 months. [Search link](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asaftman%20-user%3Asaftman%20merged%3A%3E%3D2026-01-01&type=pullrequests).
+- **GitHub contributions:** 88 merged PRs authored on GitHub in total; 24 merged into repositories not owned by `saftman` in the last 12 months. [Search link](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Asaftman%20-user%3Asaftman%20merged%3A%3E%3D2026-01-02&type=pullrequests).
 
 ## Data quality and limits
 

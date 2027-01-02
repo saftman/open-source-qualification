@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:45:17.893Z",
+  "generated_at": "2027-01-02T12:21:09.100Z",
   "account": {
     "login": "saftman",
     "created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2129,
+    "account_age_days": 2130,
     "account_age_years": 5.83,
-    "public_repositories": 55
+    "public_repositories": 56
   },
   "program": {
     "name": "Claude for Open Source",
     "program_url": "https://claude.com/contact-sales/claude-for-oss",
     "terms_url": "https://www.anthropic.com/claude-for-oss-terms",
     "application_url": "https://claude.com/open-source-max",
-    "rules_checked_at": "2027-01-01T13:45:17.893Z"
+    "rules_checked_at": "2027-01-02T12:21:09.100Z"
   },
   "totals": {
-    "public_repositories": 55,
+    "public_repositories": 56,
     "source_repositories": 15,
-    "fork_repositories": 40,
+    "fork_repositories": 41,
     "archived_public_repositories": 0,
     "stars_total": 6,
     "forks_total": 20,
     "osi_source_repositories": 7,
     "unique_contributors": 14,
     "external_contributors": 13,
-    "external_merged_prs_total": 34,
-    "external_merged_prs_12mo": 34,
+    "external_merged_prs_total": 35,
+    "external_merged_prs_12mo": 35,
     "external_merged_prs_authored_total": 24,
     "external_merged_prs_authored_12mo": 24,
     "max_external_contributors_12mo": 12,
@@ -39,11 +39,11 @@
     "package_check_failed_count": 0,
     "releases_total": 5,
     "release_asset_downloads_total": 110,
-    "commits_90d_total": 207,
+    "commits_90d_total": 212,
     "public_events_90d": 300,
-    "qualifying_public_events_90d": 85,
+    "qualifying_public_events_90d": 203,
     "account_created_at": "2021-03-04T11:30:29Z",
-    "account_age_days": 2129,
+    "account_age_days": 2130,
     "account_age_years": 5.83,
     "account_older_than_two_years": true
   },
@@ -167,7 +167,7 @@
       {
         "id": "public_activity_90d",
         "title": "Public open-source activity in the last 90 days",
-        "observed": "85 qualifying public event(s) in the last 90 days",
+        "observed": "203 qualifying public event(s) in the last 90 days",
         "status": "met",
         "sources": [
           "events"
